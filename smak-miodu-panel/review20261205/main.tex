@@ -1,0 +1,201 @@
+%  LaTeX support: latex@mdpi.com
+%  For support, please attach all files needed for compiling as well as the log file, and specify your operating system, LaTeX version, and LaTeX editor.
+
+%=================================================================
+\documentclass[foods,article,submit,moreauthors]{Definitions/mdpi}
+% The class option "submit" will be changed to "accept" by the Editorial Office when the paper is accepted.
+
+%=================================================================
+% MDPI internal commands - do not modify
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+%\externaleditor{Firstname Lastname}
+\datereceived{ }
+\daterevised{ } % Comment out if no revised date
+\dateaccepted{ }
+\datepublished{ }
+%\datecorrected{}
+%\dateretracted{}
+
+%=================================================================
+% Add packages and commands here. The following packages are loaded in our class file: fontenc, inputenc, calc, indentfirst, fancyhdr, graphicx, epstopdf, lastpage, ifthen, float, amsmath, amssymb, lineno, setspace, enumitem, mathpazo, booktabs, titlesec, etoolbox, tabto, xcolor, colortbl, soul, multirow, microtype, tikz, totcount, changepage, attrib, upgreek, array, tabularx, pbox, ragged2e, tocloft, marginnote, marginfix, enotez, amsthm, natbib, hyperref, cleveref, scrextend, url, geometry, newfloat, caption, draftwatermark, seqsplit
+\usepackage{longtable}
+\usepackage{bm}
+
+% Placeholder for information that only the authors can supply.
+% All \tbc{...} items must be completed and the macro removed before upload
+% (check: grep -n tbc *.tex).
+\newcommand{\tbc}[1]{\textcolor{red}{[TO BE COMPLETED: #1]}}
+
+% Revision (round 1, December 2026): text added or changed in response to the
+% reviewers is shown in blue. \rev{...} for inline text, the "revised"
+% environment for whole paragraphs, tables and sections.
+\definecolor{revblue}{RGB}{0,70,220}
+\newcommand{\rev}[1]{\textcolor{revblue}{#1}}
+\newenvironment{revised}{\color{revblue}}{}
+
+%=================================================================
+% Full title of the paper (Capitalized)
+\Title{Reproducibility of Honey Taste and Odor Typicality Assessment: A Blind Consumer Panel Versus the Verdicts of Four Laboratories}
+
+% Author Orchid ID: enter ID or remove command
+\newcommand{\orcidauthorA}{0009-0004-1158-0693} % Bartosz Lewandowski
+\newcommand{\orcidauthorB}{0009-0003-7214-4097} % Przemysław Rujna
+\newcommand{\orcidauthorC}{0000-0001-9178-1540} % Katarzyna Joanna Banach
+\newcommand{\orcidauthorD}{0000-0003-2580-7954} % Ewaryst Tkacz
+\newcommand{\orcidauthorE}{0000-0003-3900-7368} % Anna Gajda
+\newcommand{\orcidauthorF}{0000-0003-1865-2122} % Maciej Wróbel
+\newcommand{\orcidauthorG}{0000-0002-6289-7234} % Radosław Dzik
+\newcommand{\orcidauthorH}{0000-0002-3575-8159} % Agata Kabała-Dzik
+\newcommand{\orcidauthorI}{0009-0006-2931-1867} % Julia Rujna
+
+% Authors, for the paper (add full first names)
+\Author{Bartosz Lewandowski $^{1,}$*\orcidA{}, Przemysław Rujna $^{2}$\orcidB{}, Joanna Katarzyna Banach $^{3}$\orcidC{}, Ewaryst Tkacz $^{1}$\orcidD{}, Anna Gajda $^{4}$\orcidE{}, Radosław Dzik $^{1}$\orcidG{}, Agata Kabała-Dzik $^{6}$\orcidH{}, Julia Rujna $^{7}$\orcidI{} and Maciej Wróbel $^{5}$\orcidF{}}
+
+% MDPI internal command: Authors, for metadata in PDF
+\AuthorNames{Bartosz Lewandowski, Przemysław Rujna, Joanna Katarzyna Banach, Ewaryst Tkacz, Anna Gajda, Radosław Dzik, Agata Kabała-Dzik, Julia Rujna and Maciej Wróbel}
+
+% Affiliations / Addresses
+\address{%
+$^{1}$ \quad Department of Clinical Engineering, Academy of Silesia in Katowice, Katowice, Poland\\
+$^{2}$ \quad Polish Honey Chamber Association, Toruń, Poland\\
+$^{3}$ \quad Institute of Management and Quality Sciences, Faculty of Economics, University of Warmia and Mazury in Olsztyn, Olsztyn, Poland\\
+$^{4}$ \quad Laboratory of Bee Diseases, Department of Pathology and Veterinary Diagnostics, Institute of Veterinary Medicine, Warsaw University of Life Sciences, Warsaw, Poland\\
+$^{5}$ \quad Department of Otolaryngology and Laryngological Oncology, Collegium Medicum in Bydgoszcz, Nicolaus Copernicus University, Toruń, Poland\\
+$^{6}$ \quad Department of Pathology, Faculty of Pharmaceutical Sciences in Sosnowiec, Medical University of Silesia in Katowice, Sosnowiec, Poland\\
+$^{7}$ \quad SWPS University, Faculty of Psychology in Sopot, Sopot, Poland}
+
+% Contact information of the corresponding author
+\corres{Correspondence: bartosz.lewandowski@akademiaslaska.pl}
+
+% Abstract (Do not insert blank lines, i.e. \\)
+\abstract{Organoleptic assessment can decide whether a honey batch is admitted to the market, although the reproducibility of taste assessment is difficult to verify. This study examined interlaboratory and consumer--laboratory agreement on typicality verdicts. Seven honey batches were assessed in a blind consumer panel (138~respondents, 966~ratings) and, in parallel, by four laboratories. \rev{The rank correlation between panel typicality and the number of laboratories without objections ($\rho = 0.76$; exact $p = 0.076$) rested on one sample (P3), the only one the panel classified as typical.} After its exclusion, the panel did not discriminate between the remaining six samples ($p = 0.274$), and the typicality of the two samples flagged by most laboratories did not differ significantly from 0.5. A single consumer agreed with a laboratory on whether a sample was not typical for honey to a similar degree as with another consumer ($\kappa = 0.10$ and $0.08$). Agreement among the four laboratories was fair on the binary scale ($\kappa = 0.30$) and slight on the three-level scale ($\kappa = 0.13$)\rev{, and moderate and fair without Lab4 ($\kappa = 0.60$ and $0.33$)}. A single consumer rating reproduced the laboratory majority verdict with $\mathrm{AUC} = 0.57$. \rev{For seven batches and four laboratories, typicality assessment identified the extreme sample but was poorly reproducible for borderline samples, which argues against its stand-alone use as a criterion of commercial quality.}}
+
+% Keywords
+\keyword{honey; organoleptic assessment; blind consumer panel; interlaboratory agreement; taste typicality; commercial quality}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+\input{section-introduction}
+\input{section-methods}
+\input{section-discussion}
+
+\vspace{6pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Back matter. Every \tbc{...} must be completed by the authors before submission.
+\authorcontributions{Conceptualization, B.L. and P.R.; methodology, B.L.; software, B.L.; formal analysis, B.L.; investigation, P.R. and J.R.; 
+resources, P.R.; data curation, B.L.; writing---original draft preparation, B.L.; writing---review and editing, K.J.B., E.T., A.G., R.D., A.K.-D., J.R. and M.W.; visualization, B.L.; supervision, E.T, M.W..
+ All authors have read and agreed to the published version of the manuscript.}
+
+\funding{No external funding was received for the preparation of this manuscript. The article
+processing charge (APC) will be covered by Stowarzyszenie Polska Izba Miodu (Polish Honey
+Chamber Association). The APC funder had no role in the preparation of the manuscript or in the
+decision to submit it for publication.}
+
+\institutionalreview{The study involved voluntary, non-invasive sensory evaluation of honey samples \rev{obtained from their producers}. Participants were screened for allergies to bee products, and the collected data were analyzed anonymously. As the study did not constitute a medical experiment under Article 21 of the Polish Act of 5 December 1996 on the Professions of Physician and Dentist (Journal of Laws of 2026, item 37, as amended), approval from a medical bioethics committee under Article 29 of this Act was not required.}
+
+\informedconsent{Informed consent was obtained from all participants prior to their participation in the consumer sensory evaluation.}
+
+
+\dataavailability{The anonymized panel data, the laboratory descriptions and the analysis code are available from the corresponding author upon reasonable request.}
+
+\acknowledgments{During the preparation of this work, the authors used Claude Opus 5.5
+(Anthropic) in order to improve the readability and language of the manuscript. The authors have
+reviewed and edited the output and take full responsibility for the content of this publication.}
+
+\conflictsofinterest{The authors declare no conflicts of interest}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\abbreviations{Abbreviations}{%
+The following abbreviations are used in this manuscript:\\
+
+\noindent
+\begin{tabular}{@{}ll}
+AUC & area under the receiver operating characteristic curve\\
+CI & confidence interval\\
+DLG & German Agricultural Society (Deutsche Landwirtschafts-Gesellschaft)\\
+\rev{HMF} & \rev{5-hydroxymethylfurfural}\\
+IHC & International Honey Commission\\
+L & slightly or weakly typical (laboratory code)\\
+N & not typical for honey (laboratory code)\\
+ROC & receiver operating characteristic\\
+SD & standard deviation\\
+T & typical (laboratory code)
+\end{tabular}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\appendixtitles{yes}
+\appendixstart
+\appendix
+\section[\appendixname~\thesection]{Verbatim Odor and Taste Descriptions from the Laboratories}
+\label{app:interlab_raw}
+
+Table~\ref{tab:interlab_descriptions} lists the verbatim odor and taste
+descriptions reported by the laboratories (August 2026,
+Section~\ref{sub:interlab_methods}), which form the basis of the coding in
+Table~\ref{tab:panel_lab}.
+
+\input{appendix-descriptions}
+
+\begin{revised}
+\section[\appendixname~\thesection]{Coding Rules and Codes of the Laboratory Descriptions}
+\label{app:coding}
+
+The descriptions in Table~\ref{tab:interlab_descriptions} were coded with the
+following fixed rules, applied separately to the odor and the taste
+description. The rules were applied to the Polish working translation of the
+reports; the keywords are given below as their equivalents in the original
+wording: (i)~a description containing ``not typical'' or ``not
+honey-specific'' was coded N; (ii)~a description containing ``slightly'' or
+``weakly'' combined with ``typical'', ``source-specific'' or ``honey-specific''
+was coded L; (iii)~a description containing ``typical'', ``source-specific'' or
+``honey-specific'' without these modifiers was coded T; (iv)~a description
+without a typicality qualifier was not coded. The result of a laboratory for a
+sample was the lower of the odor and taste codes, or the only available code.
+Lab4 did not use a typicality qualifier; its final verdict ``ambiguous
+characteristics'' was coded L. Table~\ref{tab:coding} lists the codes obtained.
+
+\begin{table}[H]
+\color{revblue}
+\caption{\rev{Odor (O), taste (T) and resulting (R) codes of the four laboratories
+for each sample. N: not typical for honey; L: slightly or weakly typical (for
+Lab4: final verdict ``ambiguous characteristics''); T: typical; --: no
+typicality qualifier in the description.}\label{tab:coding}}
+\begin{tabularx}{\textwidth}{lCCCCCCCCCCCC}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Lab1}} & \multicolumn{3}{c}{\textbf{Lab2}} &
+\multicolumn{3}{c}{\textbf{Lab3}} & \multicolumn{3}{c}{\textbf{Lab4}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}
+\textbf{Sample} & O & T & R & O & T & R & O & T & R & O & T & R \\
+\midrule
+P1 & N & N & N & L & L & L & T & -- & T & -- & -- & L \\
+P2 & N & N & N & L & L & L & L & L & L & -- & -- & L \\
+P3 & T & T & T & L & L & L & T & -- & T & -- & -- & L \\
+P4 & L & L & L & L & L & L & L & L & L & -- & -- & L \\
+P5 & L & L & L & L & L & L & T & -- & T & -- & -- & L \\
+P6 & N & N & N & -- & N & N & N & N & N & -- & -- & L \\
+P7 & N & N & N & N & N & N & N & N & N & -- & -- & L \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\end{revised}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{adjustwidth}{-\extralength}{0cm}
+
+\reftitle{References}
+\bibliography{bibliography}
+
+\PublishersNote{}
+\end{adjustwidth}
+\end{document}

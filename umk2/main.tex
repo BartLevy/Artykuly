@@ -1,0 +1,233 @@
+% =====================================================================
+%  Rozdział do monografii:
+%  „Transformacja cyfrowa sektora publicznego – cyberbezpieczeństwo,
+%   regulacje prawne i sztuczna inteligencja” (Wydawnictwo Naukowe UMK)
+%
+%  Kompilacja:  pdflatex rozdzial && biber rozdzial && pdflatex rozdzial
+%               (lub: make)
+%  Bibliografia: bibliografia.bib
+% =====================================================================
+\documentclass[12pt,a4paper]{article}
+
+% ---------------------------------------------------------------------
+%  Język, kodowanie, czcionka (Times New Roman → klon newtx)
+% ---------------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage{newtxtext,newtxmath}
+\usepackage[autostyle=true]{csquotes}   % „cytat” wg zasad polskich
+
+% ---------------------------------------------------------------------
+%  Układ strony: marginesy 2,5 cm, interlinia 1,5, wcięcie 0,75 cm,
+%  wyjustowanie, ciągła numeracja stron
+% ---------------------------------------------------------------------
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\parindent}{0.75cm}
+\setlength{\parskip}{0pt}
+\usepackage{indentfirst}
+\pagestyle{plain}
+
+% ---------------------------------------------------------------------
+%  Śródtytuły: 12 pt, pogrubienie, wcięcie 0,75 cm; sekcje numerowane,
+%  podsekcje bez numeracji
+% ---------------------------------------------------------------------
+\usepackage{titlesec}
+\setcounter{secnumdepth}{1}
+\titleformat{\section}{\normalfont\normalsize\bfseries}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0.75cm}{1.5ex plus .5ex minus .2ex}{0.5ex plus .2ex}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries\itshape}{}{0pt}{}
+\titlespacing*{\subsection}{0.75cm}{1.2ex plus .5ex minus .2ex}{0.5ex plus .2ex}
+
+% ---------------------------------------------------------------------
+%  Przypisy: 10 pt, interlinia pojedyncza, wysunięcie 0,25 cm,
+%  numeracja ciągła, odnośnik w indeksie górnym
+% ---------------------------------------------------------------------
+\makeatletter
+\renewcommand\@makefntext[1]{%
+  \setlength{\hangindent}{0.25cm}\hangafter=1
+  \noindent\textsuperscript{\@thefnmark}\,#1}
+\makeatother
+\setlength{\skip\footins}{1.5em plus 4pt minus 2pt}
+
+% ---------------------------------------------------------------------
+%  Tabele i ilustracje: numer i tytuł / podpis
+% ---------------------------------------------------------------------
+\usepackage{graphicx}
+\graphicspath{{rysunki/}}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{caption}
+\captionsetup{font={small,singlespacing},labelfont=bf,labelsep=period,
+  justification=centering,skip=6pt}
+\captionsetup[table]{position=top}
+% Źródło pod tabelą/rysunkiem, np. \zrodlo{opracowanie własne}
+\newcommand{\zrodlo}[1]{\par\smallskip{\footnotesize Źródło: #1.}\par}
+
+% ---------------------------------------------------------------------
+%  Bibliografia: biblatex + biber, przypisy wg wzoru Wydawnictwa UMK
+% ---------------------------------------------------------------------
+% ---------------------------------------------------------------------
+%  Bibliografia: biblatex + biber
+%  Cytowania numeryczne [1], [2], ...
+%  Kolejność pozycji według pierwszego cytowania w tekście
+% ---------------------------------------------------------------------
+\usepackage[
+  backend=biber,
+  style=numeric,
+  sorting=none,
+  giveninits=true,
+  maxnames=3,
+  minnames=1,
+  dateabbrev=false,
+  isbn=false,
+  eprint=false,
+  doi=true,
+  url=true
+]{biblatex}
+
+\addbibresource{bibliografia.bib}
+
+% DOI jako pełny odnośnik
+\DeclareFieldFormat{doi}{%
+  \url{https://doi.org/#1}%
+}
+
+% Jeżeli jest DOI, nie powtarzaj odnośnika w polu URL
+\AtEveryBibitem{%
+  \iffieldundef{doi}
+    {}
+    {\clearfield{url}%
+     \clearfield{urlyear}%
+     \clearfield{urlmonth}%
+     \clearfield{urlday}}%
+}
+
+% Bibliografia: 10 pt, interlinia pojedyncza
+\renewcommand*{\bibfont}{\footnotesize\setstretch{1}}
+\setlength{\bibitemsep}{0.3\baselineskip}
+
+% Nagłówek bibliografii
+\defbibheading{bibliography}[Bibliografia]{%
+  \section*{#1}%
+}
+
+\usepackage{color}
+
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+
+% ---------------------------------------------------------------------
+%  Pierwsza strona rozdziału
+% ---------------------------------------------------------------------
+\makeatletter
+\newcommand{\autorzy}[1]{\def\@autorzy{#1}}
+\newcommand{\afiliacja}[1]{\def\@afiliacja{#1}}
+\newcommand{\tytulPL}[1]{\def\@tytulPL{#1}}
+\newcommand{\tytulEN}[1]{\def\@tytulEN{#1}}
+\newcommand{\naglowekRozdzialu}{%
+  \begingroup
+  \singlespacing
+  \noindent{\bfseries\@autorzy}\par
+  \noindent\@afiliacja\par
+  \vspace{2\baselineskip}
+  \begin{center}\bfseries\MakeUppercase{\@tytulPL}\\[0.5\baselineskip]
+    \MakeUppercase{\@tytulEN}\end{center}
+  \vspace{\baselineskip}
+  \endgroup}
+\makeatother
+
+% Abstrakty: Times New Roman 10 pt
+\newenvironment{streszczenie}[2]% #1 = etykieta abstraktu, #2 = etykieta słów kluczowych
+  {\def\etykietaSlow{#2}\par\footnotesize\singlespacing\noindent\textbf{#1:}\space\ignorespaces}
+  {\par}
+\newcommand{\slowakluczowe}[1]{\par\smallskip\noindent\textbf{\etykietaSlow:} #1\par\medskip}
+
+% =====================================================================
+\begin{document}
+% =====================================================================
+
+\autorzy{r. pr.~Magdalena Dowgalec, dr~inż.~Bartosz Lewandowski}
+\afiliacja{Atende S.A.}
+\tytulPL{Prawo do zapomnienia w systemach, które mają pamiętać.}
+\tytulEN{The Right to Be Forgotten in Systems Designed to Remember}
+
+\naglowekRozdzialu
+
+\begin{streszczenie}{Abstrakt}{Słowa kluczowe}
+Prawo do usunięcia danych (art.~17 RODO) wymaga usunięcia danych osobowych
+bez zbędnej zwłoki. Jednocześnie art.~32 RODO zobowiązuje administratora do
+utrzymywania zdolności szybkiego przywrócenia danych po incydencie. Kopie
+zapasowe i nośniki jednokrotnego zapisu (WORM) projektuje się po to, aby ich
+zawartość się nie zmieniała, dlatego realizacja prawa do usunięcia jest w nich
+najtrudniejsza. Skoordynowana akcja Europejskiej Rady Ochrony Danych z 2025~r.
+potwierdziła, że wielu administratorów nie ma procedur usuwania danych z kopii
+i polega wyłącznie na ich rotacji. Artykuł porównuje pięć metod realizacji
+żądania usunięcia: usunięcie w systemie produkcyjnym, selektywne usunięcie
+z kopii, usunięcie odroczone z wyłączeniem danych z użytku, usuwanie
+kryptograficzne przez zniszczenie klucza oraz zniszczenie całej kopii lub
+nośnika z ponownym zapisem danych podlegających retencji. Metody oceniono
+równolegle w wymiarze prawnym i technicznym według kryteriów obejmujących to,
+co pozostaje na nośniku, selektywność, czas do uzyskania skutku,
+weryfikowalność, wpływ na integralność kopii oraz koszt. Analizę zilustrowano
+studium przypadku obejmującym kopie krótkoterminowe, archiwum WORM i dane
+objęte ustawowym obowiązkiem przechowywania. Stawiamy tezę, że żadna metoda
+nie jest najlepsza we wszystkich środowiskach, a usunięcie odroczone jest do
+przyjęcia jedynie przy krótkiej retencji kopii. Usuwanie kryptograficzne może
+zastąpić fizyczne usunięcie danych tylko wtedy, gdy architekturę kluczy
+zaplanowano z góry, zniszczono wszystkie kopie klucza, a algorytmy chroniące
+klucze pozostaną odporne na przyszłą kryptoanalizę, w tym na ataki z użyciem
+komputerów kwantowych. Wkładem artykułu jest wspólna, prawno-techniczna skala
+oceny metod usuwania, prosty test wyboru metody oraz rekomendacje projektowe
+zgodne z zasadą uwzględniania ochrony danych w fazie projektowania.
+
+\medskip
+\slowakluczowe{prawo do usunięcia danych, RODO, kopie
+zapasowe, nośniki WORM, usuwanie kryptograficzne, sanityzacja nośników,
+ochrona danych w fazie projektowania}
+\end{streszczenie}
+
+% TODO: wersja robocza tłumaczenia – do weryfikacji przez autora
+\begin{streszczenie}{Abstract}{Key words}
+Abstract en
+\slowakluczowe{GDPR, personal data protection, right to erasure, data deletion, cryptographic erasure, irreversibility of erasure}
+\end{streszczenie}
+
+
+\include{tresc}
+% ---------------------------------------------------------------------
+%  Bibliografia (alfabetycznie, z pliku bibliografia.bib)
+% ---------------------------------------------------------------------
+\printbibliography
+
+% ---------------------------------------------------------------------
+\section*{Nota biograficzna}
+
+{\footnotesize\setstretch{1}
+\noindent{r. pr. \textbf{Magdalena Dowgalec} - radczyni prawna w wiodącym polskim przedsiębiorstwie informatycznym Atende S.A. dostarczającym innowacyjne rozwiązania IT. Odpowiada za kompleksowe doradztwo prawne we wszystkich obszarach działalności organizacji. Specjalizuje się w prawie nowych technologii i cyberbezpieczeństwie, w szczególności w zagadnieniach związanych z dyrektywą NIS2 i rozporządzeniem DORA, a także w ochronie danych osobowych (RODO), prawie autorskim oraz prawie zamówień publicznych. Przygotowuje i negocjuje umowy dotyczące zaawansowanych usług i projektów IT, dbając o bezpieczeństwo prawne oraz skuteczne zabezpieczenie interesów biznesowych. Łączy wiedzę prawniczą z praktycznym rozumieniem procesów technologicznych, wspierając organizację w minimalizowaniu ryzyk i realizacji strategicznych inicjatyw. Jest autorką szeregu publikacji naukowych oraz prelegentką na konferencjach, podczas których dzieli się wiedzą i doświadczeniem zawodowym.}
+\\\\
+dr inż. \textbf{Bartosz Lewandowski} - Dyrektor Działu Innowacji i Rozwoju w~Atende S.A. 
+oraz adiunkt w~Katedrze Inżynierii Klinicznej Akademii Śląskiej. 
+Zajmuje się sztuczną inteligencją, bezpieczeństwem i~suwerennością danych oraz innowacyjnymi 
+technologiami medycznymi i~finansowymi. 
+Posiada ponad 15-letnie doświadczenie w~projektowaniu i~wdrażaniu
+systemów informatycznych oraz zarządzaniu zespołami
+badawczo-rozwojowymi. Rozwija rozwiązania wykorzystujące lokalne
+modele językowe, architektury RAG i~agentów AI, ze~szczególnym
+uwzględnieniem cyberbezpieczeństwa, ochrony informacji
+i~suwerenności danych. Prowadzi badania nad zastosowaniami AI w~medycynie, m.in. w~analizie obrazów diagnostycznych oraz predykcji,
+a~także nad uwierzytelnianiem bezpieczeństwa żywności metodami uczenia maszynowego. 
+Współtworzył rozwiązania z~zakresu bezpiecznego cyfrowego zarządzania dokumentami, 
+w~tym system ChainDoc oparty na technologii blockchain, realizujący wymogi trwałego nośnika w~bankowości. 
+Zespół ChainDoc otrzymał nagrodę ComputerWorld za najlepsze wdrożenie technologii blockchain 
+oraz nagrodę Smart City Forum w~kategorii usług wspólnych. 
+Organizator \enquote{Konferencji PI} w Toruniu, prelegent na konferencjach krajowych oraz międzynarodowych.
+
+\par}
+
+\end{document}

@@ -1,0 +1,476 @@
+RESPONSE TO REVIEWERS
+
+Manuscript: Reproducibility of Honey Taste and Odor Typicality Assessment:
+A Blind Consumer Panel Versus the Verdicts of Four Laboratories
+Journal: Foods (MDPI)
+
+The authors thank both Reviewers for their careful reading of the manuscript
+and for comments that led to a clearer description of the samples, of the
+laboratory procedures and of the coding, to an additional sensitivity analysis
+and to a more limited formulation of the conclusions. All comments were
+addressed. In the revised manuscript, all added or changed text is shown in
+blue. Line numbers refer to the revised PDF with line numbering (submission
+version); "p." denotes the page of that PDF. Comments are reproduced in full,
+followed by the response and the list of changes.
+
+==========================================================================
+REVIEWER 1
+==========================================================================
+
+General comment
+---------------
+"Thank you for submitting this interesting and timely manuscript comparing
+blind consumer typicality assessments with laboratory evaluations across honey
+batches. [...] Please find below a few specific comments and suggestions aimed
+at further clarifying and strengthening the manuscript."
+
+Response: The authors thank the Reviewer for the positive assessment of the
+topic and of the transparency of the limitations. Each specific comment is
+answered below.
+
+--------------------------------------------------------------------------
+Comment R1.1
+--------------------------------------------------------------------------
+"Introduction/Sensors and early quality detection: Please consider starting by
+mentioning that human senses in honey act as the primary/first-line quality
+detectors (and remain so in routine practice), while emphasizing their
+limitations when standardization or objective compliance decisions are
+required."
+
+Response: The suggestion was adopted. The Introduction now opens with the
+statement that the senses of sight, smell and taste are the first detectors of
+honey quality, used by beekeepers, packers, inspectors and consumers before
+any instrumental analysis, and that organoleptic examination remains the first
+step of routine honey assessment (with references to the International Honey
+Commission methodology and to the coordinated control plan of the European
+Commission). The following sentence was extended to state that the
+limitations of the senses become apparent when a standardized result or an
+objective decision on compliance is required.
+
+Changes: Section 1, first paragraph (p. 1-2, lines 21-29), in blue.
+
+--------------------------------------------------------------------------
+Comment R1.2
+--------------------------------------------------------------------------
+"Competence vs. difficulty of sensory assessment: Detecting an off-odor or
+visual defect is not inherently difficult for an untrained person, as anyone
+can notice a bad smell or poor appearance; however, accurately describing,
+qualifying, and benchmarking those attributes requires specific sensory
+competence. Please clarify this distinction and highlight why a competent,
+trained sensory panel is needed for structured descriptive evaluation."
+
+Response: The authors agree that this distinction is central to the
+interpretation of the results. A new paragraph was added to the Introduction.
+It states that a marked off-odor, foaming caused by fermentation or a visible
+impurity can be noticed without training, whereas the accurate description,
+qualification of intensity and benchmarking against the profile of a honey
+type require organoleptic competence (knowledge of descriptors, calibrated
+intensity scales, reference materials and verified assessor performance). For
+this reason, structured descriptive evaluation is entrusted to selected and
+trained panels whose performance is monitored. The paragraph also states that
+a typicality judgment belongs to the second category, because it requires a
+comparison with a reference profile. The Discussion (Section 4.1) now refers
+to this distinction: the consumers registered differences in sweetness
+intensity, but the classification of a sample as typical or not typical
+requires a reference profile and trained assessors.
+
+Changes: Section 1, new paragraph before the aim of the study (p. 2-3,
+lines 69-80); Section 4.1, first paragraph of the interpretation (p. 12,
+lines 415-417); all in blue.
+
+--------------------------------------------------------------------------
+Comment R1.3
+--------------------------------------------------------------------------
+"Microscopic analyses in Section 2.1 (Honey Samples): In the first paragraph
+of Section 2.1, please clarify what is meant by "microscopic analyses"
+(specifically melissopalynological / pollen analysis, as referenced elsewhere
+in the manuscript), and state explicitly if pollen analysis was performed on
+the seven honey batches."
+
+Response: The first paragraph of Section 2.1 was rewritten. It now states that
+the microscopic analysis was a melissopalynological (pollen) analysis, and
+that it was performed on all seven batches by Lab1 and Lab2 (relative
+frequencies of pollen types; Lab2 counted 500 pollen grains per sample) within
+the same orders as the organoleptic assessment. Lab1-Lab3 also estimated the
+yeast and starch content and described the honeydew elements and the other
+sediment. The previous sentence on analyses "performed before the present
+study" was removed, because the revised text and the new Table 1 report the
+analyses performed in parallel with the organoleptic assessment (see also the
+response to Comment R2.6). The main pollen types of each sample are given in
+the new Table 1.
+
+Changes: Section 2.1, first paragraph (p. 3, lines 88-98) and new Table 1
+(p. 3), in blue.
+
+--------------------------------------------------------------------------
+Comment R1.4
+--------------------------------------------------------------------------
+"Storage/preservation method and visual state at purchase: Please specify
+whether a particular storage or preservation method was applied to the honey
+samples prior to and between evaluations, and describe the visual appearance/
+state of the honeys (e.g., color, clarity, crystallization, presence of
+fermentation signs) at the time of purchase."
+
+Response: A paragraph on storage and appearance was added to Section 2.1. The
+honeys were not purchased on the retail market but obtained from their
+producers; this is now stated in Section 2.1 (and corrected in the
+Institutional Review Board Statement, which previously referred to
+commercially available samples). The visual appearance of the honeys at the
+time of receipt from the producers was not recorded, and this is stated
+explicitly and added to the limitations. No preservation method was
+applied: the batches were stored in their original packaging and were
+neither filtered nor heated. For the laboratory assessment, subsamples were
+transferred to sterile plastic containers; according to the test reports,
+they were received and stored by the laboratories at room temperature. The state of the samples at the time of the laboratory
+assessment is described on the basis of the reports: color (water-white/extra
+white for P1 and P2 and very light/white for the other samples according to
+Lab2 and Lab3; straw-colored to dark yellow and tea-colored for P6 according
+to Lab4), clarity and crystallization (P1, P2 and P5 liquid; P4 crystallized
+or partly crystallized according to all laboratories; P3, P6 and P7 partly
+crystallized according to Lab2 and Lab3 but liquid according to Lab4, P7
+turbid), and signs of fermentation (no report described foaming or other
+visible signs of fermentation; Lab4 reported an odor characteristic of signs
+of fermentation in P1, P5 and P6). Because the panel (May-July 2026) and the
+laboratory assessment (August 2026) were separated by one to three months, the
+Limitations section continues to state that storage-dependent characteristics
+may have changed in this period.
+
+Changes: Section 2.1, new paragraph (p. 4, lines 108-122); Section 4.3
+(Limitations), fifth point (p. 13-14, lines approx. 487-490); in blue.
+
+--------------------------------------------------------------------------
+Comment R1.5
+--------------------------------------------------------------------------
+"Panel characteristics (Section 3.1) and manuscript structure: Please
+illustrate/summarize the consumer panel characteristics clearly (e.g., via a
+concise summary table or figure alongside the text). Furthermore, please
+evaluate whether Section 3.1 (Panel Characteristics) truly represents a study
+result or if it belongs in the Materials and Methods section [...]; if it is
+not one of the expected results, please move it to Materials and Methods."
+
+Response: The authors agree that the respondent demographics describe the
+study material rather than a study result. The former Section 3.1 was moved to
+Section 2.2 (Blind Consumer Panel), shortened, and supplemented with a new
+Table 2, which gives the number and percentage of respondents by gender, age
+group and frequency of honey consumption, including missing answers. The
+Results section now begins with the organoleptic profile of the samples.
+
+Changes: Section 2.2, new paragraph and Table 2 (p. 4-5, lines 146-151);
+former Section 3.1 removed from the Results; in blue.
+
+==========================================================================
+REVIEWER 2
+==========================================================================
+
+General comment
+---------------
+"This study addresses a topic of practical relevance and presents some
+interesting findings. However, there are still several issues regarding the
+evaluation design, the comparability between consumer and laboratory
+assessments, and the interpretation of the results. The current findings do
+not fully support the conclusion that sensory typicality assessment is
+unsuitable as an independent criterion for commercial quality evaluation."
+
+Response: The authors thank the Reviewer for the critical reading. In
+response, the evaluation conditions of the laboratories were described in
+detail, the coding decisions were justified and made fully traceable, a
+sensitivity analysis excluding Lab4 and an exact and leave-one-out analysis
+of the rank correlation were added, the characteristics of the samples were
+reported, and the conclusions were limited to the conditions examined. The
+specific responses follow.
+
+--------------------------------------------------------------------------
+Comment R2.1
+--------------------------------------------------------------------------
+"The evaluation conditions for consumers and laboratories were different.
+Consumers evaluated blind-coded samples in random order, whereas the
+laboratories received samples as standard commercial orders without coding
+their commercial identities. Did the laboratories know the sample origins or
+producers? Please clarify this point and discuss whether it could have
+influenced their judgments."
+
+Response: The laboratories did not know the producers or the declared origin
+of the samples. The original wording ("without coding with respect to the
+commercial identity") was imprecise and was replaced. Each subsample (about
+100 g in a sterile plastic container) was labeled only with the order number and the
+batch code. The laboratories received no information on the producer, brand
+or declared botanical or geographical origin, and knew only the party
+commissioning and paying for the analyses; they were not informed about the
+parallel orders placed with the other laboratories. The test reports confirm
+this: in all of them the sample is identified only by the order number and
+the batch code, and in the Lab1 reports the field for the kind/origin of the
+sample is empty.
+
+The Reviewer is right that the conditions of consumers and laboratories
+differed in another respect, which is now stated and discussed: the orders
+placed with Lab1-Lab3 covered the determination of the botanical and
+geographical origin, so these laboratories assessed odor and taste together
+with their own pollen and physicochemical results for the same sample,
+whereas the consumers had no such information. A qualifier such as
+"source-specific" presupposes knowledge of the pollen spectrum, and Lab1
+related the odor and taste of some samples explicitly to it ("odour and taste
+are not in accordance with the pollen spectrum"). The laboratory verdicts
+were therefore not purely organoleptic. This difference is added to the
+Limitations.
+
+Changes: Section 2.3, first paragraph (p. 5, lines 158-170); Section 4.3
+(Limitations), third point (p. 13, lines approx. 479-485); in blue.
+
+--------------------------------------------------------------------------
+Comment R2.2
+--------------------------------------------------------------------------
+"The definition of "typicality" differs between consumers and laboratories.
+Consumers evaluated whether the taste was "typical of natural honey", while
+the laboratories considered both "typical for honey" and "typical for the
+source". In addition, Lab4 used the description "ambiguous characteristics",
+which was classified as L. How can these different criteria be directly
+compared?"
+
+Response: The authors agree that the constructs are not identical and
+therefore did not compare them directly on the full scale. All comparisons
+with the panel use only one category, N ("not typical for honey"). In all
+reports, this category referred to honey in general (not to the botanical
+source) and was linked to non-compliance with Directive 2001/110/EC or to a
+recommendation to test for adulteration; it therefore corresponds to the
+panel question whether the taste is typical of natural honey. The two frames
+of reference of the laboratories (honey in general or the botanical source)
+affect only the distinction between T and L, which is not used in any
+comparison with the panel. The Lab4 verdict "ambiguous characteristics" does
+not state that the sample is not typical for honey; on the binary scale it is
+therefore "no objection", regardless of whether it is coded L or T. These
+points are now stated explicitly in Section 2.3, and the Limitations state
+that the comparison was restricted to the category "not typical for honey"
+because the panel question and the laboratory procedures are not identical.
+
+Changes: Section 2.3, coding paragraph (p. 6, lines 187-201); Section 4.3
+(Limitations), second point (p. 13, line approx. 479); in blue.
+
+--------------------------------------------------------------------------
+Comment R2.3
+--------------------------------------------------------------------------
+"The correlation results seem to be strongly influenced by sample P3. The
+Spearman correlation was 0.76 (p = 0.049), but became non-significant after
+excluding P3 (p = 0.109). This raises concerns about the reliability of the
+correlation. Please provide further explanation of this result."
+
+Response: The authors agree that the correlation is not robust and revised
+both the analysis and its interpretation. Because of the small number of
+samples (n = 7) and the ties in the number of laboratories without objections,
+the asymptotic p-value is only approximate. An exact permutation test (all
+7! = 5040 permutations) was therefore added: it gives p = 0.076 for the full
+set (p = 0.178 without P3), so the correlation is not significant at
+alpha = 0.05. A leave-one-out analysis was also added: rho ranged from 0.62
+(without P6 or P7) to 0.93 (without P1) and reached p < 0.05 in 3 of the 7
+subsets. For the mean T/L/N code, the correlation remained significant in the
+exact test (rho = 0.87, p = 0.019).
+
+The explanation is now given in the text. P3 was the only sample that the
+panel classified as typical (0.905) and the only one with the highest
+laboratory codes and no objection. The typicality of the other six samples
+ranged only from 0.438 to 0.558 with overlapping confidence intervals, so
+their order in the panel was largely random. With seven samples, a single
+sample at the end of the ranking determines the result. The correlation is
+therefore presented only as a description of the ranking of these batches,
+not as evidence of agreement between the panel and the laboratories. The
+abstract was revised accordingly and reports the exact p-value.
+
+Changes: Abstract; Section 2.4 (Statistical Analysis), description of the
+exact permutation and leave-one-out analyses (p. 7, lines 252-253); Section
+3.3, "Ranking and contrast" (p. 9, lines 312-318); interpretation at the end
+of Section 3 (p. 11, lines 333-346); all in blue.
+
+--------------------------------------------------------------------------
+Comment R2.4
+--------------------------------------------------------------------------
+"The equal weighting of the four laboratories needs further justification.
+The laboratories used different assessment methods, and Lab4 followed a
+non-accredited method. Why were all four laboratories given equal weight in
+the analysis? Please consider providing a sensitivity analysis excluding
+Lab4."
+
+Response: The justification was added to Section 2.3: there is no external
+basis for weighting the laboratories; all four are commissioned in commercial
+practice to assess honey, their verdicts have the same consequences for a
+batch, and the differences in method are part of the variability that the
+study set out to examine. As suggested, all laboratory measures were
+recalculated without Lab4. The results are now reported in Section 3.2 and
+3.3 and taken into account in the Abstract, Discussion and Conclusions:
+
+- agreement among Lab1-Lab3: binary scale kappa = 0.60 (moderate; full
+  agreement on 5 of 7 samples), three-level scale kappa = 0.33 (fair; full
+  agreement on 3 of 7 samples), compared with kappa = 0.30 and 0.13 for all
+  four laboratories;
+- the majority verdict did not change (P6 and P7); P1 and P2 remained flagged
+  by Lab1 only;
+- pairwise agreement: laboratory-laboratory 81.0% (kappa = 0.60),
+  consumer-laboratory 57.8% (kappa = 0.13), consumer-consumer unchanged
+  (54.6%, kappa = 0.08);
+- AUC of a single consumer rating against the majority verdict and the error
+  rates were unchanged (AUC = 0.570, 95% CI 0.536-0.603), because the
+  majority verdict did not change;
+- the Spearman correlations were unchanged, because Lab4 assigned the same
+  code to all samples.
+
+The exclusion of Lab4 thus increases interlaboratory agreement, which shows
+that part of the disagreement results from the difference in method; this is
+now stated in the Discussion. The conclusions on the consumer-laboratory
+comparison do not depend on the inclusion of Lab4. Even Lab1-Lab3, which used
+descriptive methods with a typicality qualifier, did not agree on P1 and P2.
+
+Changes: Section 2.3, coding paragraph (p. 6, lines 202-206); Section 2.4
+(p. 6, line 229); Section 3.2 (p. 8, lines 283-286); Section 3.3 (p. 9,
+lines approx. 299-318); Section 4, second paragraph (p. 12, lines 391-395);
+Section 4.3 (Limitations), fourth point; Section 5, second paragraph (p. 14,
+line 521); Abstract; all in blue.
+
+--------------------------------------------------------------------------
+Comment R2.5
+--------------------------------------------------------------------------
+"Some of the coding procedures for laboratory results appear subjective. The
+lower rating of odor and taste was used as the final rating, while Lab4's
+"ambiguous characteristics" was classified as L. Please explain the reasons
+for these decisions and how the consistency of the coding was checked."
+
+Response: The reasons for both decisions were added to Section 2.3.
+(i) The lower of the odor and taste scores was used because the legal
+requirement applies to each attribute separately (honey must not have any
+foreign taste or odor, Directive 2001/110/EC), so that an objection to either
+attribute suffices for a finding of non-compliance, and because the reports
+drew their conclusions on odor and taste jointly. (ii) Lab4 did not use a
+typicality qualifier; its verdict "ambiguous characteristics" (with respect
+to PN-88/A-77626) means that the varietal characteristics could not be
+confirmed, not that the sample is not typical for honey. Code T would
+attribute to Lab4 a positive typicality statement that it did not make, and
+code N an objection that it did not raise. On the binary scale used in all
+comparisons with the panel, L and T are equivalent, so this decision affects
+only the three-level measures.
+
+Scope of the coding: the coding was deliberately restricted to transcribing
+the typicality qualifier written by the laboratories themselves; the
+descriptive terms (e.g., "sweet, fruity, malty") were not interpreted or
+coded. A code N therefore records the laboratory's own statement "not typical
+for honey" or "not honey-specific", not a judgment of the authors. Because no
+standard definition or reference for taste typicality exists, which is the
+subject of this study, the codes cannot be validated against a correct
+classification; what can be ensured is that they reproduce the laboratories'
+wording without additional interpretation. Judgment by the authors was
+required only in the two places explained above, the use of the lower of the
+odor and taste scores and the code L for the Lab4 verdict.
+
+Consistency and transparency of the coding: the coding was performed with
+fixed keyword rules applied to the Polish working translation of the reports
+(the original wording is given in Table A1), so it is deterministic and gives
+the same result on every application. The rules and
+the resulting odor, taste and final codes of each laboratory for each sample
+are now listed in a new Appendix B (Table A2), so that every code can be
+traced back to the verbatim wording in Table A1. The robustness of the coding
+decisions was checked with three alternative variants, all of which left the
+majority verdict of the laboratories unchanged: coding of the taste
+descriptions only; coding of the Lab4 descriptions indicating fermentation or
+an unnatural or candy-like odor as N (binary kappa = 0.47); and exclusion of
+Lab4 (see the response to Comment R2.4). The Limitations state that the
+coding is a simplification made by the authors and that the alternative
+codings did not change the majority verdict.
+
+Changes: Section 2.3, coding paragraph (p. 6, lines 187-215); new Appendix B
+with Table A2 (p. 17, lines 571-584); Section 4.3 (Limitations), third point;
+all in blue.
+
+--------------------------------------------------------------------------
+Comment R2.6
+--------------------------------------------------------------------------
+"More information on the physicochemical and microscopic characteristics of
+the honey samples is needed. The authors stated that all seven samples met
+commercial quality requirements, but the corresponding data were not
+provided. Please include the main physicochemical parameters and pollen
+analysis results to better characterize the samples."
+
+Response: The characteristics of the samples are now reported in a new
+Table 1 (Section 2.1). The physicochemical and microscopic analyses were
+performed by Lab1-Lab3 within the same orders as the organoleptic assessment
+(August 2026). Table 1 gives, for each sample, the electrical conductivity
+(Lab1/Lab2/Lab3), the main pollen types with their relative frequencies
+(Lab1; Lab2), the estimated yeast content and the conclusions of the
+laboratories on the botanical and geographical origin, together with the
+methods used. These orders did not include moisture, HMF, diastase activity
+or sugar composition, and this is stated in the text. The previous statement
+that all samples met the commercial quality requirements was removed from
+Section 2.1, because it was not supported by data reported in the manuscript.
+
+The new text also reports the findings relevant to the interpretation: for P6
+and P7, which most laboratories flagged organoleptically, no botanical origin
+could be assigned, Lab2 stated that their organoleptic characteristics were
+not typical of natural honey, and Lab1 and Lab3 recommended verification of
+authenticity or testing for adulteration. For these two samples, the
+conductivity measured by Lab2 (0.84 and 0.76 mS/cm) differed by an order of
+magnitude from the values of Lab1 and Lab3 (0.07-0.11 mS/cm); the reports do
+not allow this discrepancy to be explained, and it is reported as found. The
+Discussion now notes that for P6 and P7 the organoleptic objections were
+accompanied by analytical findings that led to further testing, which is the
+role of the organoleptic test as a signal for further testing described in
+the manuscript.
+
+Changes: Section 2.1, first paragraph, new Table 1 and the following
+paragraph (p. 3-4, lines 88-107); Section 4.2 (p. 13, lines 443-446); in
+blue. The complete test reports are available from the corresponding author.
+
+--------------------------------------------------------------------------
+Comment R2.7
+--------------------------------------------------------------------------
+"The conclusion seems too strong. Considering the small number of samples and
+laboratories, as well as the differences in assessment methods, can the
+current results support the conclusion that sensory typicality assessment is
+unsuitable as an independent criterion for commercial quality evaluation?
+Please reconsider the scope of this conclusion."
+
+Response: The authors agree and limited the scope of the conclusions to the
+conditions examined. The changes are as follows:
+
+- Abstract: the final sentence now reads "For seven batches and four
+  laboratories, typicality assessment identified the extreme sample but was
+  poorly reproducible for borderline samples, which argues against its
+  stand-alone use as a criterion of commercial quality." The statement that
+  the assessment "does not meet the objectivity required" was removed.
+- Conclusions, first paragraph: the conclusion is introduced as a result
+  obtained for seven batches and four laboratories, the verb was changed to
+  the past tense ("was too variable"), and a sentence was added stating that,
+  because of the small number of batches and laboratories and the differences
+  between the laboratory methods, the conclusion applies to the conditions
+  examined and requires confirmation in a formal interlaboratory study.
+- Conclusions, second paragraph: "three independent findings" was changed to
+  "three findings", "unacceptably low" to "low", and the kappa values without
+  Lab4 were added.
+- Conclusions, third paragraph: the statement on decisions was restricted to
+  borderline samples ("could depend" instead of "would depend"), the
+  recommendation against a binary judgment was restricted to the absence of a
+  common reference and of a verified measure of assessor agreement, and
+  "serious doubts" was changed to "doubts".
+- Discussion, Section 4.2: the recommendation on the role of organoleptic
+  assessment is formulated as a suggestion following from the results, and
+  typicality judgments are excluded only as a stand-alone criterion as long as
+  no reference exists.
+- Limitations: the number of laboratories, the equal weighting of methods,
+  the non-blind conditions of the laboratories with respect to their own
+  analytical results and the missing record of appearance at receipt were
+  added, together with the statement that confirmation requires a larger set
+  of batches and a formal interlaboratory study with coded samples and a
+  common reference material.
+
+The authors consider that the limited conclusion is supported by the data:
+for the borderline samples, the panel as a whole gave no verdict, a single
+consumer rating reproduced the laboratory majority with AUC = 0.57 regardless
+of the inclusion of Lab4, and the laboratories themselves did not agree on
+P1 and P2 even when Lab4 was excluded.
+
+Changes: Abstract; Section 4.2 (p. 13, lines approx. 458-463); Section 4.3
+(p. 13-14, lines 473-493); Section 5 (p. 14-15, lines 501-539); all in blue.
+
+==========================================================================
+Additional changes
+==========================================================================
+- The abbreviation HMF was added to the list of abbreviations.
+- Two new tables were inserted (Table 1, physicochemical and
+  melissopalynological characteristics; Table 2, panel characteristics), and
+  the subsequent tables were renumbered automatically.
+- A label was added to Section 3.2 for cross-referencing; no text was changed
+  there apart from the passages listed above.
