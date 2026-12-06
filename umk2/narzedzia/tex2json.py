@@ -211,6 +211,14 @@ class Inline:
                     pre = opts[0] if len(opts) == 2 else ""
                     add("[" + (pre + " " if pre else "") + ", ".join(nums)
                         + (", " + post if post else "") + "]")
+                elif name == "footcites":
+                    while i < len(s) and s[i] in "[{":
+                        if s[i] == "[":
+                            _, i = read_group(s, i, "[", "]")
+                        else:
+                            _, i = read_group(s, i)
+                    self.fn_count += 1
+                    runs.append({"fn": self.fn_count})
                 elif name == "footcite":
                     if s[i] == "[":
                         _, i = read_group(s, i, "[", "]")

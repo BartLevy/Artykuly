@@ -1,0 +1,148 @@
+% =====================================================================
+%  Bibliografia rozdziału – plik dla biber/biblatex.
+%
+%  Konwencje:
+%   - volume   = tom („t. 62”), number = numer zeszytu („nr 5”),
+%     eid      = numer artykułu (np. e1211),
+%   - doi      = sam identyfikator (bez https://doi.org/),
+%   - urldate  = data dostępu w formacie RRRR-MM-DD,
+%   - pages    = NIE jest drukowane; strony podaje się w cytowaniu:
+%                \footcite[5--9]{klucz},
+%   - shorttitle = skrót tytułu przy kolejnych powołaniach (dz. cyt.),
+%   - akty prawne: typ @legislation, publikator w polu note.
+% =====================================================================
+@legislation{rodo2016,
+  title      = {Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych)},
+  shorttitle = {RODO},
+  note       = {Dz.Urz. UE L 119 z 4.05.2016, s. 1--88},
+  sortkey    = {Rozporządzenie 2016/679},
+}
+
+
+
+
+@article{politou2018backups,
+  author  = {Politou, E. and Michota, A. and Alepis, E. and
+             Pocs, M. and Patsakis, C.},
+  title   = {Backups and the right to be forgotten in the {GDPR}:
+             An uneasy relationship},
+  journal = {Computer Law \& Security Review},
+  volume  = {34},
+  number  = {6},
+  pages   = {1247--1257},
+  year    = {2018},
+  doi     = {10.1016/j.clsr.2018.08.006},
+  url     = {https://doi.org/10.1016/j.clsr.2018.08.006}
+}
+
+@techreport{edpb2026erasure,
+  author      = {{European Data Protection Board}},
+  title       = {2025 Coordinated Enforcement Action:
+                 Implementation of the right to erasure by controllers},
+  institution = {European Data Protection Board},
+  year        = {2026},
+  month       = feb,
+  type        = {Raport},
+  note        = {Przyjęty 10 lutego 2026 r.
+                 Dostęp: 13 listopada 2026 r.},
+  url         = {https://www.edpb.europa.eu/system/files/documents/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf}
+}
+
+@techreport{nist2025sanitization,
+  author      = {Chandramouli, R. and Hibbard, E. A.},
+  title       = {Guidelines for Media Sanitization},
+  institution = {National Institute of Standards and Technology},
+  type        = {NIST Special Publication},
+  number      = {800-88r2},
+  address     = {Gaithersburg, MD},
+  year        = {2025},
+  doi         = {10.6028/NIST.SP.800-88r2},
+  url         = {https://doi.org/10.6028/NIST.SP.800-88r2}
+}
+
+@misc{icoerasure,
+  author = {{Information Commissioner's Office}},
+  title  = {Right to erasure},
+  url    = {https://ico.org.uk/for-organisations/guide-to-dp/guide-to-the-uk-gdpr/individual-rights/right-to-erasure},
+  note   = {Dostęp: 13 listopada 2026 r.}
+}
+
+@inproceedings{reardon2013sok,
+  author    = {Reardon, J. and Basin, D. and Capkun, S.},
+  title     = {{SoK}: Secure Data Deletion},
+  booktitle = {2013 IEEE Symposium on Security and Privacy},
+  pages     = {301--315},
+  publisher = {IEEE},
+  year      = {2013},
+  doi       = {10.1109/SP.2013.28},
+  url       = {https://doi.org/10.1109/SP.2013.28}
+}
+
+@inproceedings{boneh1996revocable,
+  author    = {Boneh, Dan and Lipton, Richard J.},
+  title     = {A Revocable Backup System},
+  booktitle = {Proceedings of the 6th USENIX Security Symposium},
+  address   = {San Jose, CA},
+  pages     = {91--96},
+  publisher = {USENIX Association},
+  year      = {1996},
+  url       = {https://www.usenix.org/conference/6th-usenix-security-symposium/revocable-backup-system}
+}
+
+@article{politou2018forgetting,
+  author     = {Politou, E. and Alepis, E. and Patsakis, C.},
+  title      = {Forgetting personal data and revoking consent under the {GDPR}:
+                Challenges and proposed solutions},
+  shorttitle = {Forgetting personal data},
+  journal    = {Journal of Cybersecurity},
+  volume     = {4},
+  number     = {1},
+  eid        = {tyy001},
+  year       = {2018},
+  doi        = {10.1093/cybsec/tyy001},
+  url        = {https://doi.org/10.1093/cybsec/tyy001}
+}
+
+@article{scope2022purging,
+  author     = {Scope, N. and Rasin, A. and Lenard, B. and
+                Wagner, J. and Heart, K.},
+  title      = {Purging Compliance from Database Backups by Encryption},
+  shorttitle = {Purging Compliance},
+  journal    = {Journal of Data Intelligence},
+  volume     = {3},
+  number     = {1},
+  pages      = {149--168},
+  year       = {2022},
+  doi        = {10.26421/JDI3.1-4},
+  url        = {https://doi.org/10.26421/JDI3.1-4}
+}
+
+@article{shastri2020gdpr,
+  author     = {Shastri, S. and Banakar, V. and Wasserman, M. and
+                Kumar, A. and Chidambaram, V.},
+  title      = {Understanding and Benchmarking the Impact of {GDPR}
+                on Database Systems},
+  shorttitle = {Impact of GDPR on Database Systems},
+  journal    = {Proceedings of the VLDB Endowment},
+  volume     = {13},
+  number     = {7},
+  pages      = {1064--1077},
+  year       = {2020},
+  doi        = {10.14778/3384345.3384354},
+  url        = {https://doi.org/10.14778/3384345.3384354}
+}
+
+@inproceedings{sarkar2020lethe,
+  author     = {Sarkar, S. and Papon, T. I. and Staratzis, D. and
+                Athanassoulis, M.},
+  title      = {Lethe: A Tunable Delete-Aware {LSM} Engine},
+  shorttitle = {Lethe},
+  booktitle  = {Proceedings of the 2020 ACM SIGMOD International
+                Conference on Management of Data},
+  address    = {Portland, OR},
+  pages      = {893--908},
+  publisher  = {ACM},
+  year       = {2020},
+  doi        = {10.1145/3318464.3389757},
+  url        = {https://doi.org/10.1145/3318464.3389757}
+}

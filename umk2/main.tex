@@ -72,50 +72,149 @@
 % ---------------------------------------------------------------------
 %  Bibliografia: biblatex + biber, przypisy wg wzoru Wydawnictwa UMK
 % ---------------------------------------------------------------------
-% ---------------------------------------------------------------------
-%  Bibliografia: biblatex + biber
-%  Cytowania numeryczne [1], [2], ...
-%  Kolejność pozycji według pierwszego cytowania w tekście
-% ---------------------------------------------------------------------
 \usepackage[
   backend=biber,
-  style=numeric,
-  sorting=none,
-  giveninits=true,
-  maxnames=3,
-  minnames=1,
+  style=verbose-trad2,     % pełny opis przy 1. powołaniu, Tamże, dz. cyt.
+  sorting=nty,
+  dashed=false,            % pełne nazwisko przy każdej pozycji
+  giveninits=true,         % J. Nowak / Nowak J.
+  maxnames=3, minnames=1,
+  idemtracker=false,       % bez „tenże”
+  loccittracker=false,     % bez „loc. cit.”
   dateabbrev=false,
-  isbn=false,
-  eprint=false,
-  doi=true,
-  url=true
+  isbn=false, eprint=false,
+  doi=true, url=true,
 ]{biblatex}
-
 \addbibresource{bibliografia.bib}
 
-% DOI jako pełny odnośnik
-\DeclareFieldFormat{doi}{%
-  \url{https://doi.org/#1}%
-}
+% --- interpunkcja: przecinki między elementami opisu
+\renewcommand*{\newunitpunct}{\addcomma\space}
+\renewcommand*{\intitlepunct}{\addspace}
+\DeclareDelimFormat{finalnamedelim}{\addcomma\space}
+\DeclareDelimFormat[bib,biblist]{nametitledelim}{%
+  \ifnameundef{author}{\addcolon\space}{\addcomma\space}}% „(red.): Tytuł”
+\DeclareDelimFormat{editortypedelim}{\addspace}
 
-% Jeżeli jest DOI, nie powtarzaj odnośnika w polu URL
-\AtEveryBibitem{%
+% --- nazwiska: w przypisach „J. Nowak”, w bibliografii „Nowak J.”
+\DeclareNameAlias{default}{given-family}
+\DeclareNameAlias{sortname}{given-family}
+\DeclareNameAlias{labelname}{given-family}
+\renewcommand*{\revsdnamepunct}{}
+\AtBeginBibliography{%
+  \DeclareNameAlias{default}{family-given}%
+  \DeclareNameAlias{sortname}{family-given}}
+
+% --- (red.)
+\DeclareFieldFormat{editortype}{\mkbibparens{#1}}
+
+% --- tytuły kursywą, tytuł czasopisma w cudzysłowie, akty prawne prosto
+\DeclareFieldFormat*{title}{\mkbibemph{#1}}
+\DeclareFieldFormat*{booktitle}{\mkbibemph{#1}}
+\DeclareFieldFormat*{citetitle}{\mkbibemph{#1}}
+\DeclareFieldFormat{journaltitle}{\mkbibquote{#1}}
+\DeclareFieldFormat[legislation]{title}{#1}
+\DeclareFieldFormat[legislation]{citetitle}{#1}
+
+% --- strony: „s. 5”; zakres stron rozdziału nie jest drukowany
+%     (bibliografia „bez numerów stron”, w przypisie strony = postnote)
+\DeclareFieldFormat{postnote}{\mkpageprefix[pagination]{#1}}
+\AtEveryBibitem{\clearfield{pages}}
+\AtEveryCitekey{\clearfield{pages}}
+
+% --- „(w:)” + redaktorzy przed tytułem tomu zbiorowego
+\renewbibmacro*{in:}{%
+  \ifentrytype{article}
+    {}
+    {\setunit{\addspace}%
+     \printtext{(w\addcolon)}%
+     \setunit{\addspace}%
+     \ifnameundef{editor}
+       {}
+       {\printnames{editor}%
+        \setunit{\addspace}%
+        \printtext{\mkbibparens{\bibstring{editor}}\addcolon}%
+        \clearname{editor}%
+        \setunit{\addspace}}}}
+
+% --- czasopismo: „Tytuł czasopisma” 2000, t. 7, nr 1 (12), e1211
+\renewbibmacro*{journal+issuetitle}{%
+  \usebibmacro{journal}%
+  \setunit*{\addspace}%
+  \printfield{year}%
+  \setunit{\addcomma\space}%
+  \printfield{volume}%
+  \setunit{\addcomma\space}%
+  \printfield{number}%
+  \setunit{\addcomma\space}%
+  \printfield{eid}%
+  \newunit}
+\DeclareFieldFormat[article]{volume}{t\adddot~#1}
+\DeclareFieldFormat[article]{number}{nr~#1}
+
+% --- wydawnictwo, miejsce rok: „Wydawnictwo, Warszawa 2000”
+\renewbibmacro*{publisher+location+date}{%
+  \printlist{publisher}%
+  \setunit*{\addcomma\space}%
+  \printlist{location}%
+  \setunit*{\addspace}%
+  \usebibmacro{date}%
+  \newunit}
+
+% --- DOI jako pełny odnośnik, bez daty dostępu; w przypisie tylko przy
+%     pierwszym powołaniu i po numerze strony: „…, s. 15, https://doi.org/…”
+\newcommand*{\urlDOI}[1]{\url{https://doi.org/#1}}
+\DeclareFieldFormat{doi}{\urlDOI{#1}}
+\AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}\clearfield{urlyear}}}
+\AtEveryCitekey{%
+  \global\let\cytDOI\relax
   \iffieldundef{doi}
     {}
-    {\clearfield{url}%
-     \clearfield{urlyear}%
-     \clearfield{urlmonth}%
-     \clearfield{urlday}}%
-}
+    {\clearfield{url}\clearfield{urlyear}%
+     \ifciteseen{}{\savefield{doi}{\cytDOItmp}\global\let\cytDOI\cytDOItmp}%
+     \clearfield{doi}}}
+\renewbibmacro*{cite:postnote}{%
+  \usebibmacro{postnote}%
+  \ifx\cytDOI\relax\else
+    \setunit{\addcomma\space}%
+    \printtext{\expandafter\urlDOI\expandafter{\cytDOI}}%
+    \global\let\cytDOI\relax
+  \fi}
 
-% Bibliografia: 10 pt, interlinia pojedyncza
+% --- strony WWW: „www.nazwastrony.pl (dostęp 01.06.2026 r.)”
+\DeclareFieldFormat{url}{\url{#1}}
+\renewbibmacro*{url+urldate}{%
+  \printfield{url}%
+  \iffieldundef{urlyear}
+    {}
+    {\setunit*{\addspace}%
+     \printtext[parens]{%
+       \bibstring{urlseen}\addspace
+       \mkdayzeros{\thefield{urlday}}.\mkmonthzeros{\thefield{urlmonth}}.%
+       \thefield{urlyear}\addspace r\adddot}}}
+
+% --- akty prawne: „Ustawa z dnia … (Dz.U. … z późn. zm.)”
+\DeclareBibliographyDriver{legislation}{%
+  \usebibmacro{bibindex}%
+  \usebibmacro{begentry}%
+  \printfield{title}%
+  \setunit{\addspace}%
+  \printtext[parens]{\printfield{note}}%
+  \usebibmacro{finentry}}
+
+% --- kolejne powołanie aktu prawnego: sam skrót (np. „RODO”), bez „dz. cyt.”
+\renewbibmacro*{cite:title}{%
+  \printtext[bibhyperlink]{%
+    \printfield[citetitle]{labeltitle}%
+    \ifentrytype{legislation}
+      {}
+      {\setunit{\printdelim{nametitledelim}}%
+       \bibstring[\mkibid]{opcit}}}}
+
+% --- bibliografia: 10 pt, wyjustowanie, wysunięcie 0,25 cm
 \renewcommand*{\bibfont}{\footnotesize\setstretch{1}}
+\setlength{\bibhang}{0.25cm}
 \setlength{\bibitemsep}{0.3\baselineskip}
-
-% Nagłówek bibliografii
-\defbibheading{bibliography}[Bibliografia]{%
-  \section*{#1}%
-}
+\defbibheading{bibliography}[Bibliografia]{\section*{#1}}
 
 \usepackage{color}
 
@@ -167,35 +266,71 @@ zapasowe i nośniki jednokrotnego zapisu (WORM) projektuje się po to, aby ich
 zawartość się nie zmieniała, dlatego realizacja prawa do usunięcia jest w nich
 najtrudniejsza. Skoordynowana akcja Europejskiej Rady Ochrony Danych z 2025~r.
 potwierdziła, że wielu administratorów nie ma procedur usuwania danych z kopii
-i polega wyłącznie na ich rotacji. Artykuł porównuje pięć metod realizacji
-żądania usunięcia: usunięcie w systemie produkcyjnym, selektywne usunięcie
+i polega wyłącznie na ich rotacji. \textcolor{blue}{Z perspektywy prawnej
+bronimy tezy, że obowiązki ciągłości działania wynikające z RODO, dyrektywy
+NIS2 i rozporządzenia DORA nie tworzą generalnego wyjątku od art.~17 RODO.
+Mogą jedynie wpływać na sposób i kolejność realizacji usunięcia, jeżeli
+administrator wykaże konieczność zachowania integralności kopii, wyłączy
+dane z użycia i usunie je z odtworzonego systemu.} Artykuł porównuje \textcolor{blue}{różne} metody realizacji
+żądania usunięcia\textcolor{blue}{, w tym} usunięcie w systemie produkcyjnym, selektywne usunięcie
 z kopii, usunięcie odroczone z wyłączeniem danych z użytku, usuwanie
 kryptograficzne przez zniszczenie klucza oraz zniszczenie całej kopii lub
 nośnika z ponownym zapisem danych podlegających retencji. Metody oceniono
 równolegle w wymiarze prawnym i technicznym według kryteriów obejmujących to,
 co pozostaje na nośniku, selektywność, czas do uzyskania skutku,
-weryfikowalność, wpływ na integralność kopii oraz koszt. Analizę zilustrowano
-studium przypadku obejmującym kopie krótkoterminowe, archiwum WORM i dane
-objęte ustawowym obowiązkiem przechowywania. Stawiamy tezę, że żadna metoda
+weryfikowalność, wpływ na integralność kopii oraz koszt. Stawiamy tezę, że żadna metoda
 nie jest najlepsza we wszystkich środowiskach, a usunięcie odroczone jest do
 przyjęcia jedynie przy krótkiej retencji kopii. Usuwanie kryptograficzne może
 zastąpić fizyczne usunięcie danych tylko wtedy, gdy architekturę kluczy
 zaplanowano z góry, zniszczono wszystkie kopie klucza, a algorytmy chroniące
 klucze pozostaną odporne na przyszłą kryptoanalizę, w tym na ataki z użyciem
-komputerów kwantowych. Wkładem artykułu jest wspólna, prawno-techniczna skala
-oceny metod usuwania, prosty test wyboru metody oraz rekomendacje projektowe
+komputerów kwantowych\textcolor{blue}{, a po zniszczeniu klucza identyfikacja
+osoby przestaje być racjonalnie możliwa}. Wkładem artykułu jest wspólna, prawno-techniczna skala
+oceny metod usuwania oraz rekomendacje projektowe
 zgodne z zasadą uwzględniania ochrony danych w fazie projektowania.
 
 \medskip
 \slowakluczowe{prawo do usunięcia danych, RODO, kopie
 zapasowe, nośniki WORM, usuwanie kryptograficzne, sanityzacja nośników,
-ochrona danych w fazie projektowania}
+ochrona danych w fazie projektowania\textcolor{blue}{, retencja,
+anonimizacja, cyberbezpieczeństwo}}
 \end{streszczenie}
 
-% TODO: wersja robocza tłumaczenia – do weryfikacji przez autora
+% Tłumaczenie abstraktu (grudzień 2026) – do weryfikacji przez autorów
 \begin{streszczenie}{Abstract}{Key words}
-Abstract en
-\slowakluczowe{GDPR, personal data protection, right to erasure, data deletion, cryptographic erasure, irreversibility of erasure}
+\textcolor{blue}{The right to erasure (Article~17 GDPR) requires personal data
+to be erased without undue delay. At the same time, Article~32 GDPR obliges
+the controller to maintain the ability to restore the availability of data
+in a timely manner after an incident. Backups and write-once (WORM) media are
+designed so that their content does not change, which makes the right to
+erasure hardest to implement in them. The 2025 coordinated enforcement action
+of the European Data Protection Board confirmed that many controllers have no
+procedures for erasing data from backups and rely solely on backup rotation.
+From a legal perspective, we argue that business continuity obligations under
+the GDPR, the NIS2 Directive and the DORA Regulation do not create a general
+exception to Article~17 GDPR. They may only affect the manner and sequence of
+erasure, provided that the controller demonstrates the need to preserve backup
+integrity, puts the data beyond use and removes them from the restored system.
+The article compares various methods of handling an erasure request,
+including erasure in the production system, selective erasure from backups,
+deferred erasure with the data put beyond use, cryptographic erasure by key
+destruction, and destruction of the entire backup or medium followed by
+rewriting the data subject to retention. The methods are assessed in parallel
+from a legal and a technical perspective against criteria covering what
+remains on the medium, selectivity, time to effect, verifiability, impact on
+backup integrity, and cost. We argue that no method is best in all
+environments and that deferred erasure is acceptable only where backup
+retention is short. Cryptographic erasure can replace physical erasure only
+if the key architecture has been planned in advance, all copies of the key
+have been destroyed, the algorithms protecting the keys remain resistant to
+future cryptanalysis, including attacks using quantum computers, and, once
+the key has been destroyed, identifying the data subject is no longer
+reasonably possible. The article contributes a common legal and technical
+scale for assessing erasure methods and design recommendations consistent
+with the principle of data protection by design.}
+\slowakluczowe{\textcolor{blue}{right to erasure, GDPR, backups, WORM media,
+cryptographic erasure, media sanitisation, data protection by design,
+retention, anonymisation, cybersecurity}}
 \end{streszczenie}
 
 

@@ -37,7 +37,51 @@
    "kwLabel": "Słowa kluczowe",
    "runs": [
     {
-     "t": "Prawo do usunięcia danych (art. 17 RODO) wymaga usunięcia danych osobowych bez zbędnej zwłoki. Jednocześnie art. 32 RODO zobowiązuje administratora do utrzymywania zdolności szybkiego przywrócenia danych po incydencie. Kopie zapasowe i nośniki jednokrotnego zapisu (WORM) projektuje się po to, aby ich zawartość się nie zmieniała, dlatego realizacja prawa do usunięcia jest w nich najtrudniejsza. Skoordynowana akcja Europejskiej Rady Ochrony Danych z 2025 r. potwierdziła, że wielu administratorów nie ma procedur usuwania danych z kopii i polega wyłącznie na ich rotacji. Artykuł porównuje pięć metod realizacji żądania usunięcia: usunięcie w systemie produkcyjnym, selektywne usunięcie z kopii, usunięcie odroczone z wyłączeniem danych z użytku, usuwanie kryptograficzne przez zniszczenie klucza oraz zniszczenie całej kopii lub nośnika z ponownym zapisem danych podlegających retencji. Metody oceniono równolegle w wymiarze prawnym i technicznym według kryteriów obejmujących to, co pozostaje na nośniku, selektywność, czas do uzyskania skutku, weryfikowalność, wpływ na integralność kopii oraz koszt. Analizę zilustrowano studium przypadku obejmującym kopie krótkoterminowe, archiwum WORM i dane objęte ustawowym obowiązkiem przechowywania. Stawiamy tezę, że żadna metoda nie jest najlepsza we wszystkich środowiskach, a usunięcie odroczone jest do przyjęcia jedynie przy krótkiej retencji kopii. Usuwanie kryptograficzne może zastąpić fizyczne usunięcie danych tylko wtedy, gdy architekturę kluczy zaplanowano z góry, zniszczono wszystkie kopie klucza, a algorytmy chroniące klucze pozostaną odporne na przyszłą kryptoanalizę, w tym na ataki z użyciem komputerów kwantowych. Wkładem artykułu jest wspólna, prawno-techniczna skala oceny metod usuwania, prosty test wyboru metody oraz rekomendacje projektowe zgodne z zasadą uwzględniania ochrony danych w fazie projektowania.",
+     "t": "Prawo do usunięcia danych (art. 17 RODO) wymaga usunięcia danych osobowych bez zbędnej zwłoki. Jednocześnie art. 32 RODO zobowiązuje administratora do utrzymywania zdolności szybkiego przywrócenia danych po incydencie. Kopie zapasowe i nośniki jednokrotnego zapisu (WORM) projektuje się po to, aby ich zawartość się nie zmieniała, dlatego realizacja prawa do usunięcia jest w nich najtrudniejsza. Skoordynowana akcja Europejskiej Rady Ochrony Danych z 2025 r. potwierdziła, że wielu administratorów nie ma procedur usuwania danych z kopii i polega wyłącznie na ich rotacji. ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "Z perspektywy prawnej bronimy tezy, że obowiązki ciągłości działania wynikające z RODO, dyrektywy NIS2 i rozporządzenia DORA nie tworzą generalnego wyjątku od art. 17 RODO. Mogą jedynie wpływać na sposób i kolejność realizacji usunięcia, jeżeli administrator wykaże konieczność zachowania integralności kopii, wyłączy dane z użycia i usunie je z odtworzonego systemu.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " Artykuł porównuje ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "różne",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " metody realizacji żądania usunięcia",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": ", w tym",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " usunięcie w systemie produkcyjnym, selektywne usunięcie z kopii, usunięcie odroczone z wyłączeniem danych z użytku, usuwanie kryptograficzne przez zniszczenie klucza oraz zniszczenie całej kopii lub nośnika z ponownym zapisem danych podlegających retencji. Metody oceniono równolegle w wymiarze prawnym i technicznym według kryteriów obejmujących to, co pozostaje na nośniku, selektywność, czas do uzyskania skutku, weryfikowalność, wpływ na integralność kopii oraz koszt. Stawiamy tezę, że żadna metoda nie jest najlepsza we wszystkich środowiskach, a usunięcie odroczone jest do przyjęcia jedynie przy krótkiej retencji kopii. Usuwanie kryptograficzne może zastąpić fizyczne usunięcie danych tylko wtedy, gdy architekturę kluczy zaplanowano z góry, zniszczono wszystkie kopie klucza, a algorytmy chroniące klucze pozostaną odporne na przyszłą kryptoanalizę, w tym na ataki z użyciem komputerów kwantowych",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": ", a po zniszczeniu klucza identyfikacja osoby przestaje być racjonalnie możliwa",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ". Wkładem artykułu jest wspólna, prawno-techniczna skala oceny metod usuwania oraz rekomendacje projektowe zgodne z zasadą uwzględniania ochrony danych w fazie projektowania.",
      "i": false,
      "b": false
     }
@@ -47,6 +91,12 @@
      "t": "prawo do usunięcia danych, RODO, kopie zapasowe, nośniki WORM, usuwanie kryptograficzne, sanityzacja nośników, ochrona danych w fazie projektowania",
      "i": false,
      "b": false
+    },
+    {
+     "t": ", retencja, anonimizacja, cyberbezpieczeństwo",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
     }
    ]
   },
@@ -55,16 +105,18 @@
    "kwLabel": "Key words",
    "runs": [
     {
-     "t": "Abstract en",
+     "t": "The right to erasure (Article 17 GDPR) requires personal data to be erased without undue delay. At the same time, Article 32 GDPR obliges the controller to maintain the ability to restore the availability of data in a timely manner after an incident. Backups and write-once (WORM) media are designed so that their content does not change, which makes the right to erasure hardest to implement in them. The 2025 coordinated enforcement action of the European Data Protection Board confirmed that many controllers have no procedures for erasing data from backups and rely solely on backup rotation. From a legal perspective, we argue that business continuity obligations under the GDPR, the NIS2 Directive and the DORA Regulation do not create a general exception to Article 17 GDPR. They may only affect the manner and sequence of erasure, provided that the controller demonstrates the need to preserve backup integrity, puts the data beyond use and removes them from the restored system. The article compares various methods of handling an erasure request, including erasure in the production system, selective erasure from backups, deferred erasure with the data put beyond use, cryptographic erasure by key destruction, and destruction of the entire backup or medium followed by rewriting the data subject to retention. The methods are assessed in parallel from a legal and a technical perspective against criteria covering what remains on the medium, selectivity, time to effect, verifiability, impact on backup integrity, and cost. We argue that no method is best in all environments and that deferred erasure is acceptable only where backup retention is short. Cryptographic erasure can replace physical erasure only if the key architecture has been planned in advance, all copies of the key have been destroyed, the algorithms protecting the keys remain resistant to future cryptanalysis, including attacks using quantum computers, and, once the key has been destroyed, identifying the data subject is no longer reasonably possible. The article contributes a common legal and technical scale for assessing erasure methods and design recommendations consistent with the principle of data protection by design.",
      "i": false,
-     "b": false
+     "b": false,
+     "c": "0000FF"
     }
    ],
    "kwRuns": [
     {
-     "t": "GDPR, personal data protection, right to erasure, data deletion, cryptographic erasure, irreversibility of erasure",
+     "t": "right to erasure, GDPR, backups, WORM media, cryptographic erasure, media sanitisation, data protection by design, retention, anonymisation, cybersecurity",
      "i": false,
-     "b": false
+     "b": false,
+     "c": "0000FF"
     }
    ]
   }
@@ -80,7 +132,7 @@
      "b": false
     },
     {
-     "t": "Pomysł na artykuł",
+     "t": "Wprowadzenie",
      "i": false,
      "b": false
     }
@@ -90,7 +142,18 @@
    "type": "para",
    "runs": [
     {
-     "t": "Artykuł porównuje różne sposoby wykonania prawa do usunięcia danych (art. 17 RODO) w miejscach, w których usuwanie jest trudne: w kopiach zapasowych i na nośnikach WORM (",
+     "t": "Artykuł porównuje różne sposoby wykonania prawa do usunięcia danych (art. 17 ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 – ogólnego rozporządzenia o ochronie danych, dalej:",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " RODO) w miejscach, w których usuwanie jest trudne: w kopiach zapasowych i na nośnikach WORM (",
      "i": false,
      "b": false
     },
@@ -103,17 +166,6 @@
      "t": "). Porównanie obejmuje zarówno klasyczne usuwanie (odszukanie i skasowanie danych), jak i usuwanie kryptograficzne (zniszczenie klucza, bez którego nie da się odczytać danych).",
      "i": false,
      "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Magda: w pierwszej chwili chciałem wprowadzić definicję „odpowiednich środków technicznych i organizacyjnych”, która pojawia się w RODO. Ale faktycznie przy obowiązku usnięcią danych, to za mało. Brytyjczycy w swojej ustawie mają definicję „put beyond use” (wyłączenie z użycia), w praktyczny sposób określa co zrobić z danymi, których nie możemy usunąć.",
-     "i": false,
-     "b": false,
-     "c": "0000FF"
     }
    ]
   },
@@ -158,18 +210,88 @@
    ]
   },
   {
-   "type": "heading",
-   "level": 1,
+   "type": "para",
    "runs": [
     {
-     "t": "2. ",
+     "t": "Art. 17 ust. 1 RODO zobowiązuje administratora do usunięcia danych osobowych bez zbędnej zwłoki, jeżeli zachodzi jedna z przesłanek wymienionych w tym przepisie",
      "i": false,
      "b": false
     },
     {
-     "t": "Pytanie badawcze",
+     "fn": 1
+    },
+    {
+     "t": ". Przepis nie wspomina o kopiach zapasowych. To samo rozporządzenie w art. 32 ust. 1 lit. c wymienia wśród środków bezpieczeństwa zdolność do szybkiego przywrócenia dostępności danych osobowych po incydencie fizycznym lub technicznym. Administrator utrzymuje więc kopie, których zadaniem jest przetrwanie zmian w systemie produkcyjnym. Żądanie usunięcia danych zmusza go do zmiany zawartości nośników zaprojektowanych po to, aby ich zawartość się nie zmieniała.",
      "i": false,
      "b": false
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Konflikt ten opisano w literaturze już w pierwszym roku stosowania RODO. Politou i współautorzy analizowali, jak wymogi dotyczące zapominania danych wpływają na procedury tworzenia kopii zapasowych i archiwizacji wynikające ze standardów bezpieczeństwa",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 2
+    },
+    {
+     "t": ". Problem pozostaje otwarty. W skoordynowanej akcji Europejskiej Rady Ochrony Danych (EROD) przeprowadzonej w 2025 roku połowa organów nadzorczych, które przekazały wyniki, zgłosiła zastrzeżenia dotyczące usuwania danych z kopii zapasowych. Wielu administratorów nie miało procedur dla tego przypadku i polegało na automatycznym nadpisywaniu kopii albo na ich okresach retencji",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 3
+    },
+    {
+     "t": ". Część administratorów domyślnie wyłączała kopie zapasowe z zakresu żądania i nie uzasadniała tej decyzji",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 4
+    },
+    {
+     "t": ". Prowadzone są również polityki usuwania danych poprzez szyfrowanie nośników i zniszczenie kluczy kryptograficznych, które w efekcie ma zastąpić fizyczne usunięcie danych.",
+     "i": false,
+     "b": false
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Raport wskazuje potrzebę wytycznych, które wyjaśnią, jak usuwać dane z kopii i co w tym kontekście oznacza wymóg działania bez zbędnej zwłoki",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 5
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Na tym tle należy rozważyć techniczne możliwości usuwania danych oraz dokonać analizy ich zgodności z obowiązującymi przepisami",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": ". Pytanie badawcze, na które odpowiada treść artykułu brzmi:",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
     }
    ]
   },
@@ -178,62 +300,6 @@
    "runs": [
     {
      "t": "Która metoda usuwania danych osobowych na żądanie jest najskuteczniejsza z punktu widzenia prawa i techniki, i kiedy zniszczenie kluczy kryptograficznych może zastąpić fizyczne usunięcie danych?",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 1,
-   "runs": [
-    {
-     "t": "3. ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Obowiązki",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Art. 17 ust. 1 RODO zobowiązuje administratora do usunięcia danych osobowych bez zbędnej zwłoki, jeżeli zachodzi jedna z przesłanek wymienionych w tym przepisie [1]. Przepis nie wspomina o kopiach zapasowych. To samo rozporządzenie w art. 32 ust. 1 lit. c wymienia wśród środków bezpieczeństwa zdolność do szybkiego przywrócenia dostępności danych osobowych po incydencie fizycznym lub technicznym. Administrator utrzymuje więc kopie, których zadaniem jest przetrwanie zmian w systemie produkcyjnym. Żądanie usunięcia danych zmusza go do zmiany zawartości nośników zaprojektowanych po to, aby ich zawartość się nie zmieniała.",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Konflikt ten opisano w literaturze już w pierwszym roku stosowania RODO. Politou i współautorzy analizowali, jak wymogi dotyczące zapominania danych wpływają na procedury tworzenia kopii zapasowych i archiwizacji wynikające ze standardów bezpieczeństwa [2]. Problem pozostaje otwarty. W skoordynowanej akcji Europejskiej Rady Ochrony Danych (EROD) przeprowadzonej w 2025 roku połowa organów nadzorczych, które przekazały wyniki, zgłosiła zastrzeżenia dotyczące usuwania danych z kopii zapasowych. Wielu administratorów nie miało procedur dla tego przypadku i polegało na automatycznym nadpisywaniu kopii albo na ich okresach retencji [3]. Część administratorów domyślnie wyłączała kopie zapasowe z zakresu żądania i nie uzasadniała tej decyzji [3]. Prowadzone są również polityki usuwania danych poprzez szyfrowanie nośników i zniszczenie kluczy kryptograficznych, które w efekcie ma zastąpić fizyczne usunięcie danych.",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Raport wskazuje potrzebę wytycznych, które wyjaśnią, jak usuwać dane z kopii i co w tym kontekście oznacza wymóg działania bez zbędnej zwłoki [3].",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Na tym tle należy rozważyć techniczne możliwości usuwania danych oraz dokonać analizy ich zgodności z obowiązującymi przepisami i odpowiedzieć na pyatnie, „Która metoda usuwania danych osobowych na żądanie jest najskuteczniejsza z punktu widzenia prawa i techniki?”",
      "i": false,
      "b": false
     }
@@ -253,7 +319,53 @@
    "type": "para",
    "runs": [
     {
-     "t": "Skuteczność rozumiana jest tu dwojako. W wymiarze technicznym przyjęto definicję z wytycznych NIST: sanityzacja czyni dostęp do danych docelowych niewykonalnym przy określonym nakładzie środków [4]. Definicja ta jest względna. Ta sama metoda może wystarczyć wobec przypadkowego odczytu, jednocześnie nie jest odporna na działania laboratoriów dysponujących technikami odzyskiwania danych. W wymiarze prawnym metoda jest skuteczna, gdy realizuje art. 17 RODO bez zbędnej zwłoki, a administrator potrafi to wykazać zgodnie z zasadą rozliczalności z art. 5 ust. 2 [1]. Raport EROD zaleca administratorom weryfikowanie usunięcia i zdolność do jego wykazania [3].",
+     "t": "Po stronie prawnej przyjmujemy następującą tezę: obowiązki ciągłości działania nie tworzą generalnego wyjątku od art. 17 RODO. Mogą jednak wpływać na sposób i kolejność realizacji usunięcia, jeżeli administrator wykaże, że zachowanie integralności kopii jest konieczne, zapewni, że dane objęte żądaniem nie będą wykorzystywane, oraz usunie je z odtworzonego systemu przed przywróceniem go do zwykłego użytkowania. Należy przy tym odróżnić podstawę prawną dalszego przechowywania danych od technicznego sposobu realizacji ich usunięcia.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Skuteczność rozumiana jest tu dwojako. W wymiarze technicznym przyjęto definicję z wytycznych ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "amerykańskiego National Institute of Standards and Technology",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " (NIST): sanityzacja czyni dostęp do danych docelowych niewykonalnym przy określonym nakładzie środków",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 6
+    },
+    {
+     "t": ". Definicja ta jest względna. Ta sama metoda może wystarczyć wobec przypadkowego odczytu, jednocześnie nie jest odporna na działania laboratoriów dysponujących technikami odzyskiwania danych. W wymiarze prawnym metoda jest skuteczna, gdy realizuje art. 17 RODO bez zbędnej zwłoki, a administrator potrafi to wykazać zgodnie z zasadą rozliczalności z art. 5 ust. 2",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 7
+    },
+    {
+     "t": ". Raport EROD zaleca administratorom weryfikowanie usunięcia i zdolność do jego wykazania",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 8
+    },
+    {
+     "t": ".",
      "i": false,
      "b": false
     }
@@ -263,9 +375,636 @@
    "type": "para",
    "runs": [
     {
-     "t": "Metody porównano według sześciu kryteriów. Pierwszym jest to, co po operacji pozostaje na nośniku. Drugim jest selektywność, czyli możliwość usunięcia danych jednej osoby bez naruszenia danych innych osób. Trzecim jest czas od przyjęcia żądania do skutku technicznego. Czwartym jest możliwość weryfikacji i udokumentowania operacji. Piąte kryterium obejmuje wpływ metody na integralność i dostępność kopii, a szóste jej koszt.",
+     "t": "Metody porównano według różnych kryteriów. Należą do nich: to, co po operacji pozostaje na nośniku; selektywność, czyli możliwość usunięcia danych jednej osoby bez naruszenia danych innych osób; czas od przyjęcia żądania do skutku technicznego; możliwość weryfikacji i udokumentowania operacji; wpływ metody na integralność i dostępność kopii; koszt oraz trwałość skutku w czasie.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Analizowane metody oznaczono symbolami: usunięcie w systemie produkcyjnym (M1), selektywne usunięcie z kopii zapasowych (M2), usunięcie odroczone (M3), usuwanie kryptograficzne (M4) oraz zniszczenie całej kopii lub nośnika (M5). Opisano je szczegółowo w części poświęconej technicznym metodom usuwania danych. Sformułowano następujące hipotezy badawcze:",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "format": "bullet",
+   "items": [
+    [
+     {
+      "t": "H1:",
+      "i": false,
+      "b": true
+     },
+     {
+      "t": " Żadna metoda nie jest najlepsza we wszystkich środowiskach; wybór zależy od rodzaju nośnika i od tego, czy część danych musi zostać.",
+      "i": false,
+      "b": false
+     }
+    ],
+    [
+     {
+      "t": "H2:",
+      "i": false,
+      "b": true
+     },
+     {
+      "t": " Usunięcie odroczone (M3) może być akceptowalne dla krótkoterminowych backupów, ale nie dla archiwów, w których dane pozostają czytelne latami.",
+      "i": false,
+      "b": false
+     }
+    ],
+    [
+     {
+      "t": "H3:",
+      "i": false,
+      "b": true
+     },
+     {
+      "t": " Usuwanie kryptograficzne (M4) jest najlepszym rozwiązaniem dla WORM i długiej retencji, ale tylko gdy architekturę kluczy zaplanowano z góry i zniszczono wszystkie kopie klucza",
+      "i": false,
+      "b": false
+     },
+     {
+      "t": ", a poza szyfrogramem nie pozostały kopie jawnego tekstu, eksporty, dzienniki ani dane pochodne pozwalające zidentyfikować osobę",
+      "i": false,
+      "b": false,
+      "c": "0000FF"
+     },
+     {
+      "t": ".",
+      "i": false,
+      "b": false
+     }
+    ],
+    [
+     {
+      "t": "H4:",
+      "i": false,
+      "b": true
+     },
+     {
+      "t": " Skuteczność usuwania kryptograficznego trzeba oceniać w czasie, bo zależy od przyszłej odporności algorytmów chroniących klucze.",
+      "i": false,
+      "b": false
+     }
+    ]
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Zastosowano analizę dogmatyczną przepisów RODO, dyrektywy Parlamentu Europejskiego i Rady (UE) 2022/2555 w sprawie środków na rzecz wysokiego wspólnego poziomu cyberbezpieczeństwa na terytorium Unii (dalej: dyrektywa NIS2)",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 9
+    },
+    {
+     "t": " i rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2554 w sprawie operacyjnej odporności cyfrowej sektora finansowego (dalej: DORA)",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 10
+    },
+    {
+     "t": ", orzecznictwa Trybunału Sprawiedliwości Unii Europejskiej (TSUE) oraz wytycznych i stanowisk organów ochrony danych. Uzupełnia ją analiza standardów technicznych dotyczących sanityzacji nośników i zarządzania kluczami, modelowanie zagrożeń (kto, jakimi środkami i w jakim czasie mógłby odzyskać dane). Kolejne części przedstawiają ramy prawne prawa do usunięcia danych, problem nośników WORM, techniczne metody usuwania, kwestię anonimizacji i trwałości usuwania kryptograficznego, porównanie metod oraz wnioski.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "2. ",
      "i": false,
      "b": false
+    },
+    {
+     "t": "Ramy prawne prawa do usunięcia danych",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Geneza i cel prawa do bycia zapomnianym",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Prawo do usunięcia danych osobowych było uregulowane w prawie unijnym jeszcze przed przyjęciem RODO. Jego normatywnym poprzednikiem było prawo do usunięcia danych z art. 12 lit. b dyrektywy 95/46/WE",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 11
+    },
+    {
+     "t": ". Przepis ten przyznawał osobie prawo do uzyskania sprostowania, usunięcia lub zablokowania danych, których przetwarzanie nie było zgodne z dyrektywą. Towarzyszyła mu zasada ograniczenia przechowywania. Zgodnie z nią dane mogły być przechowywane w postaci pozwalającej na identyfikację osób, których dotyczą, tylko przez okres niezbędny do realizacji celów, dla których zostały zebrane lub były dalej przetwarzane",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 12
+    },
+    {
+     "t": ". RODO utrzymało tę konstrukcję i wyraźniej powiązało usunięcie z kontrolą jednostki nad dalszym obiegiem jej danych. W literaturze art. 17 RODO ujmuje się jako rozwinięcie wcześniejszego prawa do usunięcia danych, którego stosowanie nabrało szczególnego znaczenia wobec rozpowszechniania i archiwizowania informacji w środowisku cyfrowym",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 13
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Komisja Europejska w projekcie RODO z 2012 r. nazwała art. 17 „prawem do bycia zapomnianym i do usunięcia”. Projekt miał rozwinąć istniejące prawo do usunięcia i wzmocnić je w środowisku internetowym. W szczególności przewidywał obowiązek podjęcia rozsądnych kroków, aby poinformować innych administratorów o żądaniu usunięcia linków, kopii lub replikacji danych, które zostały upublicznione",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 14
+    },
+    {
+     "t": ". Ostateczne RODO zachowało ten kierunek w art. 17 ust. 2 oraz motywie 66",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 15
+    },
+    {
+     "t": ". Cel regulacji nie polega na wymazaniu przeszłości ani na zapewnieniu jednostce prawa do kształtowania całej publicznej narracji o sobie. Chodzi o usunięcie danych, których dalsze przetwarzanie nie ma już podstawy lub nie jest zgodne z prawem, oraz o ograniczenie ich niekontrolowanego utrwalania i dalszego rozpowszechniania.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Prawo do usunięcia nie jest bezwzględne",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Art. 17 ust. 1 RODO nie nakazuje usuwania danych na każde żądanie. Obowiązek powstaje, jeżeli zachodzi co najmniej jedna z wymienionych w tym przepisie przesłanek, w tym brak dalszej niezbędności danych, cofnięcie zgody przy braku innej podstawy prawnej, skuteczny sprzeciw albo niezgodność przetwarzania z prawem. Art. 17 ust. 3 RODO przewiduje zaś sytuacje, w których usunięcie nie jest wymagane, choć zachodzi przesłanka z ust. 1. Obejmują one m.in. korzystanie z wolności wypowiedzi i informacji, wykonanie obowiązku prawnego, zadania w interesie publicznym, cele archiwalne, naukowe lub statystyczne oraz ustalenie, dochodzenie lub obronę roszczeń.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Dla rozważań objętych niniejszą publikacją szczególnie istotny jest art. 17 ust. 3 lit. b RODO. Przepis ten ustanawia wyjątek od obowiązku usunięcia danych, a nie samodzielną podstawę prawną ich dalszego przetwarzania. Jego zastosowanie wymaga wskazania konkretnego obowiązku prawnego lub zadania realizowanego w interesie publicznym albo w ramach sprawowania władzy publicznej oraz wykazania, że dalsze przetwarzanie danych objętych żądaniem jest do tego niezbędne. Niezależnie od tego administrator musi dysponować właściwą podstawą prawną przetwarzania z art. 6 ust. 1 RODO, odpowiednio z lit. c albo e. Samo przechowywanie danych w kopii zapasowej nie przesądza ani o spełnieniu wyjątku z art. 17 ust. 3 lit. b, ani o legalności dalszego przetwarzania",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 16
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "To samo rozróżnienie pozwala oddzielić obowiązek przechowywania wynikający z przepisów od retencji kopii zapasowych przyjętej organizacyjnie. Tylko pierwszy z nich może, po wykazaniu niezbędności, uzasadniać zastosowanie wyjątku z art. 17 ust. 3 lit. b. Drugi wymaga odrębnego uzasadnienia w świetle zasady ograniczenia przechowywania, o czym dalej.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Kopie zapasowe jako element bezpieczeństwa i ciągłości działania",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "RODO nie ustanawia bezwarunkowego nakazu wykonywania kopii zapasowej każdego zbioru danych. Art. 32 ust. 1 lit. c wymaga jednak, by administrator wdrożył środki zapewniające zdolność do szybkiego przywrócenia dostępności danych osobowych i dostępu do nich po incydencie fizycznym lub technicznym. Kopie zapasowe są typowym środkiem zapewnienia tej zdolności",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 17
+    },
+    {
+     "t": ". Ich zakres i częstotliwość powinny uwzględniać właściwe wymogi sektorowe oraz ocenę ryzyka, a okres przechowywania – zasadę ograniczenia przechowywania.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Dyrektywa NIS2 zobowiązuje państwa członkowskie do zapewnienia, by objęte jej zakresem podmioty kluczowe i ważne stosowały odpowiednie i proporcjonalne środki zarządzania ryzykiem cyberbezpieczeństwa. Art. 21 ust. 2 lit. c zalicza do tych środków ciągłość działania, w tym zarządzanie kopiami zapasowymi, odtwarzanie po awarii i zarządzanie kryzysowe. Rozporządzenie DORA ustanawia dla podmiotów finansowych bardziej szczegółowy reżim: art. 12 ust. 1 nakazuje opracować i udokumentować polityki tworzenia kopii zapasowych, określające zakres danych objętych kopią i minimalną częstotliwość jej wykonywania, a także procedury odtwarzania. Zgodnie z art. 12 ust. 2 systemy kopii zapasowych powinny być aktywowane według tych procedur w sposób, który nie zagraża bezpieczeństwu sieci i systemów informatycznych ani dostępności, autentyczności, integralności lub poufności danych; procedury te podlegają okresowym testom.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Obowiązki te chronią dostępność i integralność danych, lecz nie uchylają zasad RODO. Nie wynika z nich automatycznie, że administrator musi zachować wszystkie dane osobowe we wszystkich kopiach przez dowolnie długi okres. Wymogi cyberbezpieczeństwa określają potrzebę odporności i odtwarzania, natomiast RODO nadal wymaga legalności, ograniczenia celu, minimalizacji i ograniczenia przechowywania. Zakres danych objętych kopią i harmonogram retencji muszą więc godzić te wymogi w sposób oparty na ryzyku.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Nie ma podstaw do przyjęcia, że sam obowiązek tworzenia i utrzymywania kopii zapasowych stanowi zawsze przesłankę z art. 17 ust. 3 lit. b RODO. Po pierwsze, RODO ustanawia obowiązek zdolności do przywrócenia dostępności danych, a nie nakaz bezterminowego przechowywania każdej kategorii danych w każdej kopii. Po drugie, NIS2 i DORA wymagają zarządzania kopiami w ramach systemu odporności, ale ich przepisy nie zwalniają podmiotów z przestrzegania praw osób, których dane dotyczą. Po trzecie, jeżeli administrator powołuje się na art. 17 ust. 3 lit. b RODO z uwagi na prawny obowiązek utrzymywania kopii zapasowych, powinien wykazać, że wykonanie tego obowiązku wymaga dalszego przetwarzania danych objętych żądaniem w konkretnej kopii i przez okres jej przechowywania. Sam ogólny obowiązek zapewnienia ciągłości działania nie przesądza, że należy zachować każdy rekord we wszystkich kopiach. Koszt lub techniczna trudność selektywnego usunięcia mogą wpływać na wybór sposobu wykonania tego obowiązku, ale same w sobie nie stanowią przesłanki odmowy usunięcia z art. 17 ust. 3.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Wniosek ten nie oznacza, że integralność kopii jest prawnie obojętna. Raport EROD z 2026 r., podsumowujący skoordynowane działanie egzekucyjne (",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "Coordinated Enforcement Framework",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ", CEF) z 2025 r., odnotowuje, że w zależności od konfiguracji i ryzyka modyfikowanie kopii może nie być wskazane. Jeżeli administrator nie usuwa danych bezpośrednio z kopii, powinien jednak wdrożyć procedury rejestrowania żądań i zapewnić wykonanie usunięcia w systemie odtworzonym z takiej kopii. W raporcie opisano również problem ponownego przywrócenia danych, które wcześniej usunięto lub których przetwarzanie ograniczono",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 18
+    },
+    {
+     "t": ". Raport ujawnia więc problem pogodzenia ochrony integralności kopii z realizacją prawa do usunięcia oraz niejednolite praktyki, ale nie tworzy samodzielnego wyjątku od art. 17.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "W artykule opublikowanym w Biuletynie Urzędu Ochrony Danych Osobowych (UODO), omawiającym odpowiedź Urzędu na pytanie inspektora ochrony danych, przedstawiono pogląd, że kopia zapasowa pozostaje formą przechowywania, a zatem przetwarzania danych osobowych. Techniczna trudność albo czasochłonność nie stanowi samodzielnej podstawy odmowy. Autorzy artykułu wiążą obowiązek uwzględniania praw osób już na etapie projektowania systemów z art. 25 RODO",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 19
+    },
+    {
+     "t": ". Publikacja nie jest decyzją administracyjną ani wiążącą wykładnią prawa. Sam Biuletyn zastrzega, że nie wszystkie opublikowane w nim artykuły i komentarze stanowią oficjalne stanowisko organu nadzorczego. Wskazuje jednak, że administrator nie powinien zakładać, iż samo wyłączenie kopii z codziennego użycia rozstrzyga obowiązek usunięcia.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Retencja kopii zapasowych",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Zasada ograniczenia przechowywania z art. 5 ust. 1 lit. e RODO wymaga ustalenia okresu albo kryteriów retencji, które pozwalają określić, jak długo dane mogą być przechowywane. W odniesieniu do kopii zapasowych należy określić odrębny okres albo kryteria retencji, jeżeli ich cykl przechowywania różni się od okresu retencji danych w systemie produkcyjnym. Takie rozwiązanie pozwala uzasadnić czas utrzymywania kopii odrębnym celem operacyjnym, jakim jest odtworzenie systemu, i wykazać, że retencja nie prowadzi do przechowywania danych przez czas nieoznaczony.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Okres przechowywania danych osobowych w kopiach zapasowych powinien być ustalany z uwzględnieniem celu ich tworzenia i zakresu danych niezbędnych do odtworzenia systemu. EROD wskazuje, że administrator powinien określić, jakie dane i przez jaki czas są niezbędne w kopiach zapasowych i rejestrach. Jeżeli cykl przechowywania kopii różni się od okresu retencji danych w systemie produkcyjnym, różnicę tę należy odzwierciedlić w harmonogramie retencji i uzasadnić. Harmonogram powinien też przewidywać usunięcie danych po upływie ustalonego okresu oraz umożliwiać weryfikację, czy przyjęte zasady są stosowane",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 20
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Jako propozycję minimalnego zakresu harmonogramu można wskazać: kategorie kopii i danych w nich zawartych, cel i podstawę przechowywania, częstotliwość tworzenia, czas rotacji, sposób bezpiecznego nadpisania lub zniszczenia, ograniczenia dostępu oraz procedurę postępowania po odtworzeniu. Podstawę prawną i uzasadnienie okresu należy odnotować w dokumentacji retencji, a w zakresie wymaganym przez art. 30 ust. 1 lit. f RODO – także w rejestrze czynności przetwarzania. Powyższy katalog stanowi propozycję organizacyjną wyprowadzoną z obowiązku rozliczalności oraz wytycznych EROD. EROD odnotowała, że część administratorów wykorzystywała cykliczne nadpisywanie, lecz brak precyzyjnego okresu utrudniał ocenę, czy usunięcie nastąpiło bez zbędnej zwłoki",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 21
+    },
+    {
+     "t": ". Ustalenie retencji kopii nie jest zatem samo w sobie odpowiedzią na każde żądanie z art. 17, ale stanowi element wykazania zgodności i ograniczenia skutków dalszego przechowywania.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "3. ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "Nośniki WORM a realizacja prawa do usunięcia danych",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Nośniki WORM umożliwiają jednokrotny zapis danych i ich wielokrotny odczyt, przy czym zapisane informacje nie mogą być zmieniane ani usuwane w okresie, w którym obowiązuje techniczna blokada. Rozwiązanie to może służyć ochronie integralności kopii zapasowych, w tym ograniczeniu ryzyka ich zmiany lub usunięcia w następstwie ataku. W praktyce nie każda implementacja WORM działa identycznie: niezmienialność może wynikać z właściwości nośnika albo z ustawionej blokady, której czas obowiązywania i możliwość zmiany zależą od przyjętej konfiguracji. Dlatego ocena prawna powinna uwzględniać rzeczywiste parametry konkretnego rozwiązania, w szczególności okres blokady, dostęp administratorów, możliwości selektywnego usuwania oraz sposób zakończenia cyklu życia kopii.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Samo zastosowanie nośnika WORM nie zmienia kwalifikacji zapisanych na nim informacji jako danych osobowych ani nie wyłącza stosowania RODO. Przechowywanie danych na takim nośniku pozostaje przetwarzaniem w rozumieniu art. 4 pkt 2 RODO. Jeżeli zachodzi jedna z przesłanek art. 17 ust. 1 RODO i nie ma zastosowania wyjątek z art. 17 ust. 3, administrator ma obowiązek usunąć dane bez zbędnej zwłoki. Techniczna niemożność selektywnego usunięcia z nośnika może wpływać na wybór sposobu wykonania tego obowiązku, ale sama w sobie nie stanowi odrębnej podstawy dalszego przechowywania. W szczególności nie zwalnia administratora z oceny, czy okres przechowywania kopii pozostaje niezbędny dla jej celu.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Pomocniczo można odwołać się do wyroku TSUE w sprawie ",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "Digi",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ". Sprawa dotyczyła dodatkowej bazy testowej utworzonej z danych abonentów w celu przeprowadzania testów i poprawiania błędów, a nie kopii zapasowej ani nośnika WORM. Trybunał oceniał zgodność dalszego wykorzystania tych danych z zasadą ograniczenia celu oraz dopuszczalny okres ich przechowywania w bazie testowej. Wskazał, że dane nie mogą być przechowywane w tej bazie dłużej, niż jest to niezbędne do przeprowadzenia testów i poprawienia błędów. Nie rozstrzygnął jednak, że każda kopia zapasowa stanowi odrębny cel ani że jej utworzenie lub utrzymywanie automatycznie oznacza odrębny etap przetwarzania. W odniesieniu do kopii zapasowych wyrok może zatem służyć jako analogia: pokazuje, że przechowywanie danych w dodatkowym środowisku technicznym nie jest prawnie obojętne, a jego zgodność z prawem i czas retencji wymagają oceny w konkretnym kontekście",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 22
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Skoro niezmienialność nośnika sama w sobie nie wyłącza obowiązku usunięcia danych ani nie uzasadnia ich przechowywania przez nieoznaczony czas, administrator powinien uwzględnić te obowiązki już przy projektowaniu systemu i wyborze nośnika. Wybór WORM wpływa bowiem na to, czy i kiedy można usunąć dane zapisane w kopii. Zgodnie z art. 25 RODO administrator powinien więc dobrać rozwiązanie z uwzględnieniem praw osób, których dane dotyczą, oraz tak je skonfigurować, aby domyślnie przetwarzane były tylko dane niezbędne do określonego celu. EROD zaleca w tym kontekście ustalenie, jakie dane i jak długo są potrzebne w kopiach zapasowych i logach, oraz wdrożenie i testowanie procedur ich usuwania. W odniesieniu do WORM oznacza to konieczność wcześniejszego określenia zakresu danych zapisywanych na nośniku, czasu blokady oraz sposobu obsługi żądań usunięcia",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 23
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Znaczenie uprzedniej oceny właściwości technologii znajduje potwierdzenie w wytycznych EROD dotyczących technologii blockchain. Choć dokument ten nie odnosi się do nośników WORM, może stanowić punkt odniesienia ze względu na analizowane w nim ograniczenia w modyfikowaniu i usuwaniu zapisanych danych. EROD wskazuje, że techniczna niemożliwość wykonania tych operacji nie uzasadnia sama przez się odstąpienia od wymogów RODO, a ryzyka wynikające z właściwości technologii należy ocenić przed jej zastosowaniem. Wspiera to stanowisko, że niezmienialność nośnika należy uwzględnić przy projektowaniu przetwarzania i doborze środków ochrony, nie zaś traktować jako samoistną podstawę wyłączenia prawa do usunięcia",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 24
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Powyższe nie oznacza, że zastosowanie nośnika WORM jest samo w sobie niezgodne z RODO. Może ono służyć ochronie integralności kopii zapasowej, jednak cel ten należy pogodzić z obowiązkiem usuwania danych. Takie podejście wynika ze stanowisk duńskiego organu ochrony danych (Datatilsynet). Organ wymienia WORM wśród rozwiązań stosowanych do ochrony kopii, a dobór częstotliwości i rodzaju kopii wiąże z oceną ryzyka. Wskazuje również, że administrator powinien zapewnić usunięcie danych, które nie powinny już być przechowywane, jeżeli kopia zostanie wykorzystana do odtworzenia systemu. W odrębnym materiale organ zaleca usuwanie danych bezpośrednio z kopii, o ile jest to technicznie możliwe. Jeżeli selektywne usunięcie nie jest możliwe, administrator powinien zapobiec ponownemu wprowadzeniu tych danych do systemu podczas odtwarzania kopii. Stanowiska te nie ustanawiają szczególnego reżimu prawnego dla WORM, lecz wskazują środki pozwalające uwzględnić zarówno ochronę integralności kopii, jak i obowiązek usunięcia danych",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 25
+    },
+    {
+     "t": ". Podobnie omówiony wyżej raport EROD z akcji CEF odnosi się do kopii zapasowych ogólnie, nie tylko do WORM, i nie przesądza, że odroczenie usunięcia jest dopuszczalne w każdym przypadku",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 26
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Przed wyborem nośnika administrator powinien ustalić, czy dana implementacja WORM pozwala na selektywne usunięcie danych, jaki jest maksymalny okres blokady oraz w jaki sposób kończy się cykl życia nośnika. Jeżeli blokada trwa dłużej, niż uzasadnia cel i okres retencji kopii, należy rozważyć zmianę konfiguracji lub architektury, rozdzielenie danych o różnych terminach przechowywania albo wybór innego nośnika. Brak możliwości selektywnego usunięcia nie uzasadnia przechowywania danych w WORM ponad okres niezbędny dla celu kopii",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 27
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Na etapie projektowania warto również ocenić, czy WORM jest potrzebny dla wszystkich kopii i kategorii danych. Do rozwiązań ograniczających skutki niezmienialności należą krótszy czas blokady i rotacji, oddzielenie zbiorów o różnych terminach retencji oraz ograniczenie zakresu danych osobowych zapisywanych na nośniku. Jeżeli rozważane jest usunięcie kryptograficzne, jego skuteczność wymaga odrębnej oceny, omówionej w dalszej części opracowania",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 28
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "WORM należy zatem oceniać jako cechę techniczną, która wpływa na projekt systemu, możliwy czas retencji i wybór nośnika. O jego zgodności z RODO decyduje to, czy parametry blokady i cykl życia nośnika odpowiadają uzasadnionemu celowi kopii oraz czy nie prowadzą do przechowywania danych po ustaniu ich niezbędności.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
     }
    ]
   },
@@ -289,7 +1028,18 @@
    "type": "para",
    "runs": [
     {
-     "t": "Analiza obejmuje pięć metod. Metoda pierwsza stanowi punkt odniesienia, ponieważ dotyczy wyłącznie systemu produkcyjnego. Pozostałe metody różnią się sposobem postępowania z kopiami zapasowymi i należy je traktować jako uzupełnienie usuwania danych z systemów produkcyjnych.",
+     "t": "Analiza obejmuje ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "różne",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " metody. Metoda pierwsza stanowi punkt odniesienia, ponieważ dotyczy wyłącznie systemu produkcyjnego. Pozostałe metody różnią się sposobem postępowania z kopiami zapasowymi i należy je traktować jako uzupełnienie usuwania danych z systemów produkcyjnych.",
      "i": false,
      "b": false
     }
@@ -310,7 +1060,26 @@
    "type": "para",
    "runs": [
     {
-     "t": "Metoda polega na usunięciu danych osoby z bieżących baz danych i systemów. Jest warunkiem koniecznym każdej z pozostałych metod. Sama jednak nie obejmuje kopii. Brytyjski organ nadzorczy (ICO) stwierdza, że przy zasadnym żądaniu i braku wyjątku administrator musi podjąć kroki w celu usunięcia danych także z systemów kopii zapasowych [5].",
+     "t": "Metoda polega na usunięciu danych osoby z bieżących baz danych i systemów. Jest warunkiem koniecznym każdej z pozostałych metod. Sama jednak nie obejmuje kopii. Brytyjski organ nadzorczy ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "Information Commissioner's Office",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " (ICO) stwierdza, że przy zasadnym żądaniu i braku wyjątku administrator musi podjąć kroki w celu usunięcia danych także z systemów kopii zapasowych",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 29
+    },
+    {
+     "t": ".",
      "i": false,
      "b": false
     }
@@ -320,15 +1089,33 @@
    "type": "para",
    "runs": [
     {
-     "t": "Nawet w systemie produkcyjnym ta metoda bywa niepełna. Organy nadzorcze uczestniczące w akcji EROD wskazały, że część administratorów nie potrafi ustalić, gdzie znajdują się dane objęte żądaniem [3]. Niektórzy administratorzy zgłaszali trudności z usuwaniem danych w starszych systemach informatycznych i w rozbudowanych rozwiązaniach chmurowych [3]. Przeszkodą bywa też struktura samej bazy. Błędne lub niespójne klucze wiążące rekordy osoby z innymi tabelami mogą zablokować operację usunięcia albo pozostawić część rekordów poza jej zasięgiem. Klucz jest bowiem elementem, który logicznie łączy ze sobą dane przechowywane w różnych tabelach. Jeżeli kluczem identyfikującym osobę jest numer PESEL, a z tym kluczem powiązano np. operacje magazynowe, to numer ten trafia do każdej tabeli zależnej. Usunięcie rekordu osoby prowadzi wówczas, zależnie od definicji powiązań, do jednego z trzech skutków. Baza może zablokować operację, bo istnieją rekordy zależne. Może też usunąć kaskadowo również operacje magazynowe, które administrator często musi zachować z innych powodów, np. rachunkowych. Wreszcie, przy braku więzów integralności, może pozostawić w tabelach zależnych sam numer PESEL, a więc daną osobową, której usunięcia żądano. Przykład ten pokazuje, że wykonalność prawa do usunięcia danych przesądza się już na etapie projektowania bazy, zgodnie z zasadą uwzględniania ochrony danych w fazie projektowania (art. 25 ust. 1 RODO)[1] ",
+     "t": "Nawet w systemie produkcyjnym ta metoda bywa niepełna. Organy nadzorcze uczestniczące w akcji EROD wskazały, że część administratorów nie potrafi ustalić, gdzie znajdują się dane objęte żądaniem",
      "i": false,
      "b": false
     },
     {
-     "t": "Magda: wyjaśniłem czytelnikom.",
+     "fn": 30
+    },
+    {
+     "t": ". Niektórzy administratorzy zgłaszali trudności z usuwaniem danych w starszych systemach informatycznych i w rozbudowanych rozwiązaniach chmurowych",
      "i": false,
-     "b": false,
-     "c": "0000FF"
+     "b": false
+    },
+    {
+     "fn": 31
+    },
+    {
+     "t": ". Przeszkodą bywa też struktura samej bazy. Błędne lub niespójne klucze wiążące rekordy osoby z innymi tabelami mogą zablokować operację usunięcia albo pozostawić część rekordów poza jej zasięgiem. Klucz jest bowiem elementem, który logicznie łączy ze sobą dane przechowywane w różnych tabelach. Jeżeli kluczem identyfikującym osobę jest numer PESEL, a z tym kluczem powiązano np. operacje magazynowe, to numer ten trafia do każdej tabeli zależnej. Usunięcie rekordu osoby prowadzi wówczas, zależnie od definicji powiązań, do jednego z trzech skutków. Baza może zablokować operację, bo istnieją rekordy zależne. Może też usunąć kaskadowo również operacje magazynowe, które administrator często musi zachować z innych powodów, np. rachunkowych. Wreszcie, przy braku więzów integralności, może pozostawić w tabelach zależnych sam numer PESEL, a więc daną osobową, której usunięcia żądano. Przykład ten pokazuje, że wykonalność prawa do usunięcia danych przesądza się już na etapie projektowania bazy, zgodnie z zasadą uwzględniania ochrony danych w fazie projektowania (art. 25 ust. 1 RODO)",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 32
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false
     }
    ]
   },
@@ -357,7 +1144,34 @@
    "type": "para",
    "runs": [
     {
-     "t": "Koszt metody zależy od rodzaju nośnika. Taśmę zapisuje się w całości, w jednej operacji. Usunięcie jednej kopii z taśmy wymaga przepisania całej jej zawartości na nową taśmę z pominięciem tej kopii oraz skasowania starej. Operacja zużywa ograniczoną żywotność nośnika i czas napędów [6]. Nośniki jednokrotnego zapisu nie dają się wykasować. Usunięcie z nich danych wymaga przeniesienia pozostałych danych na nowy nośnik i fizycznego zniszczenia starego [6]. Na nośnikach WORM metoda w swojej podstawowej postaci jest więc niewykonalna.",
+     "t": "Koszt metody zależy od rodzaju nośnika. Taśmę zapisuje się w całości, w jednej operacji. Usunięcie jednej kopii z taśmy wymaga przepisania całej jej zawartości na nową taśmę z pominięciem tej kopii oraz skasowania starej. Operacja zużywa ograniczoną żywotność nośnika i czas napędów",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 33
+    },
+    {
+     "t": ". Nośniki jednokrotnego zapisu nie dają się wykasować. Usunięcie z nich danych wymaga przeniesienia pozostałych danych na nowy nośnik i fizycznego zniszczenia starego",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 34
+    },
+    {
+     "t": ". Na nośnikach WORM metoda w swojej podstawowej postaci jest więc niewykonalna",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": ", co najmniej w okresie obowiązywania blokady. Jak wskazano w części poświęconej nośnikom WORM, nie zwalnia to administratora z obowiązku usunięcia, lecz przenosi ciężar na projekt nośnika, czas blokady i wybór innej metody",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ".",
      "i": false,
      "b": false
     }
@@ -367,7 +1181,21 @@
    "type": "para",
    "runs": [
     {
-     "t": "Raport EROD przypomina, że kopie chronią integralność danych na wypadek incydentu, np. ataku ransomware. W zależności od konfiguracji i ryzyk modyfikowanie lub usuwanie informacji z kopii może być niewskazane [3]. Część administratorów wskazywała, że zmiana fragmentu kopii bywa niemożliwa, gdy kopia musi zostać zachowana jako całość. Wśród dobrych praktyk raport wymienia zastępowanie usuwanych danych osobowych ciągami losowych znaków, co ogranicza skutki strukturalne operacji [3]. Z perspektywy technicznej każda ingerencja w kopię tworzy nowe ryzyko: kopię po modyfikacji należy ponownie zweryfikować pod kątem możliwości odtworzenia.",
+     "t": "Jak wskazano w części poświęconej ramom prawnym, ze względu na integralność kopii jej modyfikowanie może być niewskazane.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " Część administratorów wskazywała, że zmiana fragmentu kopii bywa niemożliwa, gdy kopia musi zostać zachowana jako całość. Wśród dobrych praktyk raport wymienia zastępowanie usuwanych danych osobowych ciągami losowych znaków, co ogranicza skutki strukturalne operacji",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 35
+    },
+    {
+     "t": ". Z perspektywy technicznej każda ingerencja w kopię tworzy nowe ryzyko: kopię po modyfikacji należy ponownie zweryfikować pod kątem możliwości odtworzenia.",
      "i": false,
      "b": false
     }
@@ -398,9 +1226,32 @@
      "b": false
     },
     {
-     "t": "): administrator nie wykorzystuje ich w żadnym celu poza odtworzeniem systemu, a kopia jest przechowywana wyłącznie do jej planowej rotacji [5]. Przy każdym odtworzeniu kopii na przywrócone dane nakłada się rejestr wykonanych żądań usunięcia, a po upływie retencji kopia jest kasowana w całości z zastosowaniem uznanych metod sanityzacji nośników. Podejście to godzi prawo do usunięcia danych (art. 17 RODO) z obowiązkiem zapewnienia zdolności do szybkiego przywrócenia dostępności danych po incydencie (art. 32 ust. 1 lit. c RODO)[1]. Europejska Rada Ochrony Danych (EROD) przyznaje wprost, że modyfikowanie kopii nie zawsze jest wskazane, pod warunkiem że administrator śledzi żądania usunięcia i realizuje je w odtworzonych systemach[3].",
+     "t": "): administrator nie wykorzystuje ich w żadnym celu poza odtworzeniem systemu, a kopia jest przechowywana wyłącznie do jej planowej rotacji",
      "i": false,
      "b": false
+    },
+    {
+     "fn": 36
+    },
+    {
+     "t": ". Przy każdym odtworzeniu kopii na przywrócone dane nakłada się rejestr wykonanych żądań usunięcia, a po upływie retencji kopia jest kasowana w całości z zastosowaniem uznanych metod sanityzacji nośników. ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "Podejście to może pogodzić prawo do usunięcia danych (art. 17 RODO) z obowiązkiem zapewnienia zdolności do szybkiego przywrócenia dostępności danych po incydencie (art. 32 ust. 1 lit. c RODO)",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 37
+    },
+    {
+     "t": ", ale tylko pod warunkami omówionymi niżej (zob. też część poświęconą kopiom zapasowym w ramach prawnych).",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
     }
    ]
   },
@@ -408,7 +1259,85 @@
    "type": "para",
    "runs": [
     {
-     "t": "Rozwiązanie to jest jednak trudne w utrzymaniu. Po pierwsze, rejestr usunięć musi istnieć co najmniej tak długo jak najstarsza kopia i sam stanowi zbiór danych o osobach, które zażądały usunięcia; należy więc ograniczyć go do minimum (np. identyfikatorów w postaci skrótów). Po drugie, nałożenie rejestru musi być wbudowane w każdą ścieżkę odtwarzania: nie tylko w odtworzenie produkcyjne po awarii, lecz także w odtworzenia częściowe, migracje i odświeżanie środowisk testowych. Trudność ta ma źródło techniczne oraz organizacyjne: kopie zapasowe są niepodzielne i niemodyfikowalne, a usunięcie danych w systemach składowania ma charakter odroczony[6][2], zaś po stronie administratorów często brakuje procedur, udokumentowanych okresów retencji i przeszkolonego personelu[3].",
+     "t": "Określenie „data beyond use” (dane poza użyciem) nie zostało zdefiniowane w RODO i nie stanowi odrębnej przesłanki z art. 17 ust. 3. Wskazówki brytyjskiego ICO przedstawiały tę praktykę jako dopuszczalny w ramach brytyjskiego reżimu sposób postępowania do czasu nadpisania kopii, pod warunkiem ustalenia harmonogramu i niewykorzystywania danych do innych celów. Materiały te mają znaczenie prawnoporównawcze: powstały na gruncie brytyjskiej wersji RODO (UK GDPR), a nie unijnego RODO, i nie przesądzają o jego wykładni",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 38
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Na gruncie RODO określenie „dane poza użyciem” może opisywać czasowe ograniczenie dostępu i sposobów korzystania z danych pozostawionych w kopii. Takie zabezpieczenia powinny wyłączyć zwykłe operacyjne użycie danych: kopia powinna być odseparowana od środowiska produkcyjnego, dostęp do niej ograniczony do osób uczestniczących w odtwarzaniu, a wykorzystanie danych do innych celów – zakazane. Należy też ustalić końcowy termin przechowywania kopii.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Ograniczenie dostępu i użycia zmniejsza ryzyko dalszego wykorzystywania danych, lecz nie usuwa ich z kopii. Jeżeli po ich wyłączeniu nadal można odzyskać informacje i zidentyfikować osobę, informacje te pozostają danymi osobowymi, a ich przechowywanie nadal stanowi przetwarzanie podlegające RODO. „Wyłączenie z użycia” nie jest więc samoistną podstawą odmowy realizacji art. 17 ani automatycznym odpowiednikiem usunięcia. Może ono jedynie opisać zabezpieczenia stosowane w okresie poprzedzającym definitywne usunięcie, którego termin i uzasadnienie administrator powinien określić.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Jeżeli administrator przywraca system z kopii zapasowej, powinien sprawdzić, czy kopia nie zawiera danych, które po jej utworzeniu zostały usunięte w wyniku realizacji żądań osób, których dane dotyczą. Przed ponownym udostępnieniem systemu do zwykłego użycia powinien usunąć te dane także z przywróconego środowiska. W tym celu potrzebuje procedury pozwalającej ustalić, których danych dotyczyły wcześniejsze żądania. Jeżeli procedura opiera się na rejestrze żądań, rejestr ten należy ograniczyć do informacji niezbędnych do zapobieżenia ponownemu udostępnieniu usuniętych danych",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 39
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Rozwiązanie to jest jednak trudne w utrzymaniu. Po pierwsze, rejestr usunięć musi istnieć co najmniej tak długo jak najstarsza kopia i sam stanowi zbiór danych o osobach, które zażądały usunięcia; należy więc ograniczyć go do minimum (np. identyfikatorów w postaci skrótów). Po drugie, nałożenie rejestru musi być wbudowane w każdą ścieżkę odtwarzania: nie tylko w odtworzenie produkcyjne po awarii, lecz także w odtworzenia częściowe, migracje i odświeżanie środowisk testowych. Trudność ta ma źródło techniczne oraz organizacyjne: kopie zapasowe są niepodzielne i niemodyfikowalne, a usunięcie danych w systemach składowania ma charakter odroczony",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 40
+    },
+    {
+     "t": ", zaś po stronie administratorów często brakuje procedur, udokumentowanych okresów retencji i przeszkolonego personelu",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 41
+    },
+    {
+     "t": ".",
      "i": false,
      "b": false
     }
@@ -429,9 +1358,54 @@
    "type": "para",
    "runs": [
     {
-     "t": "Alternatywą, która usuwa potrzebę ingerencji w kopie, jest kasowanie kryptograficzne: dane szyfruje się kluczami przypisanymi do osoby lub kategorii danych, a „usunięcie” polega na zniszczeniu klucza, co czyni nieczytelnymi wszystkie kopie jednocześnie. Mechanizm opiera się zwykle na szyfrowaniu dwupoziomowym: dane każdej osoby szyfruje się odrębnym kluczem danych. Do kopii zapasowych trafia więc wyłącznie szyfrogram, a klucze nigdy nie są w nich zapisywane. Po otrzymaniu żądania usunięcia administrator kasuje dane w systemie produkcyjnym i niszczy klucz danej osoby w magazynie kluczy. Od tej chwili jej dane we wszystkich istniejących kopiach, niezależnie od ich liczby, lokalizacji i nośnika, stają się trwale nieczytelne, a przy odtworzeniu kopii rekordy bez klucza nie dają się odszyfrować (wyłączając próby łamania hasła metodą siłową). Odpada zatem konieczność prowadzenia rejestru usunięć i nakładania go przy każdym odtworzeniu, a skuteczność usunięcia nie zależy od długości cyklu retencji kopii. Koncepcję tę zaproponowano już w latach 90., wiążąc klucze z całymi kopiami zapasowymi[7]. Kasowanie kryptograficzne jest też uznaną metodą sanityzacji nośników [4]. Przenosi ono jednak ciężar problemu na zarządzanie kluczami, które muszą być przechowywane i niszczone poza zakresem samych kopii[8]. Sam magazyn kluczy również wymaga kopii zapasowych, bo jego utrata oznaczałaby utratę wszystkich danych. Jego kopie muszą więc mieć krótką retencję i podlegać tej samej procedurze niszczenia, inaczej problem kopii powraca w mniejszej skali. Skuteczność metody zakłada ponadto, że użyty szyfr pozostanie bezpieczny przez cały okres przechowywania szyfrogramu, a szyfrowanie na poziomie osoby utrudnia wyszukiwanie i indeksowanie danych.",
+     "t": "Alternatywą, która usuwa potrzebę ingerencji w kopie, jest kasowanie kryptograficzne: dane szyfruje się kluczami przypisanymi do osoby lub kategorii danych, a „usunięcie” polega na zniszczeniu klucza, co czyni nieczytelnymi wszystkie kopie jednocześnie. Mechanizm opiera się zwykle na szyfrowaniu dwupoziomowym: dane każdej osoby szyfruje się odrębnym kluczem danych. Do kopii zapasowych trafia więc wyłącznie szyfrogram, a klucze nigdy nie są w nich zapisywane. Po otrzymaniu żądania usunięcia administrator kasuje dane w systemie produkcyjnym i niszczy klucz danej osoby w magazynie kluczy. Od tej chwili jej dane we wszystkich istniejących kopiach, niezależnie od ich liczby, lokalizacji i nośnika, stają się trwale nieczytelne, a przy odtworzeniu kopii rekordy bez klucza nie dają się odszyfrować (wyłączając próby łamania hasła metodą siłową). Odpada zatem konieczność prowadzenia rejestru usunięć i nakładania go przy każdym odtworzeniu, a skuteczność usunięcia nie zależy od długości cyklu retencji kopii. Koncepcję tę zaproponowano już w latach 90., wiążąc klucze z całymi kopiami zapasowymi",
      "i": false,
      "b": false
+    },
+    {
+     "fn": 42
+    },
+    {
+     "t": ". Kasowanie kryptograficzne jest też uznaną metodą sanityzacji nośników",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 43
+    },
+    {
+     "t": ". Przenosi ono jednak ciężar problemu na zarządzanie kluczami, które muszą być przechowywane i niszczone poza zakresem samych kopii",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 44
+    },
+    {
+     "t": ". Sam magazyn kluczy również wymaga kopii zapasowych, bo jego utrata oznaczałaby utratę wszystkich danych. Jego kopie muszą więc mieć krótką retencję i podlegać tej samej procedurze niszczenia, inaczej problem kopii powraca w mniejszej skali. Skuteczność metody zakłada ponadto, że użyty szyfr pozostanie bezpieczny przez cały okres przechowywania szyfrogramu, a szyfrowanie na poziomie osoby utrudnia wyszukiwanie i indeksowanie danych.",
+     "i": false,
+     "b": false
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Selektywność metody wyznacza granularność kluczy. Zniszczenie klucza usuwa wszystko, co nim zaszyfrowano, i nic poza tym. Jeżeli klucz przypisano osobie, jego zniszczenie usuwa wszystkie jej dane, także te, które administrator musi zachować, np. dokumentację podatkową. Jeżeli klucz przypisano umowie, usunięcie danych osoby wymaga zniszczenia kluczy wszystkich jej umów, a gdy umowa dotyczy kilku osób, usuwa również dane pozostałych. Jeden szyfrogram nie może więc łączyć danych różnych osób ani danych o różnych podstawach i okresach przechowywania. Metoda wymaga zatem możliwie najbardziej złożonej struktury kluczy: klucza wyznaczonego co najmniej przez osobę, kategorię danych i okres retencji, tak aby każdemu żądaniu usunięcia i każdemu obowiązkowi przechowywania odpowiadał odrębny zbiór kluczy. Strukturę tę trzeba zaprojektować przed pierwszym zapisem danych, ponieważ szyfrogramu zapisanego w kopii nie da się później podzielić. Ceną jest duża liczba kluczy, a więc większy i bardziej krytyczny magazyn kluczy.",
+     "i": false,
+     "b": false
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Metoda ta może być przydatna przy kopiach niezmienialnych i nośnikach WORM, ale jej skuteczność zależy od architektury. Trzeba ustalić, czy istnieją inne kopie klucza, kopie jawnego tekstu, eksporty, dzienniki albo pochodne dane pozwalające odtworzyć informację. Czy zniszczenie klucza jest usunięciem w rozumieniu art. 17 RODO, zależy od tego, czy pozostały szyfrogram nadal jest daną osobową. Tę kwestię omówiono w kolejnej części.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
     }
    ]
   },
@@ -450,7 +1424,34 @@
    "type": "para",
    "runs": [
     {
-     "t": "Najbardziej radykalnym rozwiązaniem jest zniszczenie całej kopii lub nośnika połączone z ponownym zapisem danych, które muszą zostać zachowane. Procedura obejmuje kilka etapów. Najpierw kopię odtwarza się w odizolowanym środowisku, do którego nie mają dostępu systemy produkcyjne ani zwykli użytkownicy. Następnie usuwa się z niej dane objęte żądaniami usunięcia. Z pozostałych. Stara kopia jest niszczona dopiero po potwierdzeniu, że nowa jest kompletna i odtwarzalna, co chroni przed powstaniem okna, w którym organizacja nie ma żadnej sprawnej kopii. Zniszczenie starej kopii następuje metodą dobraną do rodzaju nośnika i wrażliwości danych: przez nadpisanie, przez trwałe usunięcie technikami właściwymi dla danego nośnika albo przez fizyczne zniszczenie, typowe dla taśm i nośników jednokrotnego zapisu [4]. Rozwiązanie to daje najpełniejszą gwarancję usunięcia, ale jest kosztowne i rzadko stosowane w praktyce[2]. Przy kopiach przyrostowych i różnicowych, zależnych od kopii pełnej, odbudowie podlega cały łańcuch kopii, a nie pojedynczy plik. Ingerencja w kopię podważa też jej podstawową cechę: kopia przestaje być wiernym obrazem stanu systemu z danej chwili, co ma znaczenie przy dochodzeniu roszczeń, analizie incydentów czy audycie.",
+     "t": "Najbardziej radykalnym rozwiązaniem jest zniszczenie całej kopii lub nośnika połączone z ponownym zapisem danych, które muszą zostać zachowane. Procedura obejmuje kilka etapów. Najpierw kopię odtwarza się w odizolowanym środowisku, do którego nie mają dostępu systemy produkcyjne ani zwykli użytkownicy. Następnie usuwa się z niej dane objęte żądaniami usunięcia. Z pozostałych ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "danych tworzy się nową kopię na nowym nośniku",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ". Stara kopia jest niszczona dopiero po potwierdzeniu, że nowa jest kompletna i odtwarzalna, co chroni przed powstaniem okna, w którym organizacja nie ma żadnej sprawnej kopii. Zniszczenie starej kopii następuje metodą dobraną do rodzaju nośnika i wrażliwości danych: przez nadpisanie, przez trwałe usunięcie technikami właściwymi dla danego nośnika albo przez fizyczne zniszczenie, typowe dla taśm i nośników jednokrotnego zapisu",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 45
+    },
+    {
+     "t": ". Rozwiązanie to daje najpełniejszą gwarancję usunięcia, ale jest kosztowne i rzadko stosowane w praktyce",
+     "i": false,
+     "b": false
+    },
+    {
+     "fn": 46
+    },
+    {
+     "t": ". Przy kopiach przyrostowych i różnicowych, zależnych od kopii pełnej, odbudowie podlega cały łańcuch kopii, a nie pojedynczy plik. Ingerencja w kopię podważa też jej podstawową cechę: kopia przestaje być wiernym obrazem stanu systemu z danej chwili, co ma znaczenie przy dochodzeniu roszczeń, analizie incydentów czy audycie.",
      "i": false,
      "b": false
     }
@@ -619,6 +1620,12 @@
        "t": "zachowane kopie kluczy, przyszła kryptoanaliza",
        "i": false,
        "b": false
+      },
+      {
+       "t": "; szyfrogram może pozostać daną osobową",
+       "i": false,
+       "b": false,
+       "c": "0000FF"
       }
      ]
     ],
@@ -665,7 +1672,299 @@
      "b": false
     },
     {
-     "t": "Porównania skuteczności metod",
+     "t": "Anonimizacja i trwałość usuwania kryptograficznego",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Anonimizacja i pseudonimizacja",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "RODO nie zawiera legalnej definicji anonimizacji. Nie określa też konkretnych metod, które należy zastosować, aby uznać dane za anonimowe. Kryterium oceny wynika jednak z motywu 26 RODO, który odwołuje się do możliwości zidentyfikowania osoby, której dane dotyczą. Zgodnie z tym motywem należy uwzględnić wszystkie środki, których użycia można racjonalnie oczekiwać od administratora lub innej osoby. Ocena nie ogranicza się zatem do informacji dostępnych administratorowi w jednym zbiorze. Obejmuje również możliwość połączenia danych z innymi informacjami, jeżeli takie połączenie jest realne, a nie wyłącznie hipotetyczne. Trafność takiego podejścia potwierdza wyrok w sprawie ",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "Breyer",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ", w którym TSUE, interpretując dyrektywę 95/46/WE, uznał, że dla kwalifikacji informacji jako danych osobowych nie jest konieczne, aby wszystkie informacje pozwalające zidentyfikować osobę znajdowały się w dyspozycji jednego podmiotu. Istotne jest również to, czy administrator może racjonalnie uzyskać informacje uzupełniające od innego podmiotu",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 47
+    },
+    {
+     "t": ". Znaczenie mają między innymi koszt i czas potrzebne do identyfikacji, dostępna technologia oraz jej rozwój.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "W praktyce samo usunięcie imienia, nazwiska lub innego bezpośredniego identyfikatora nie przesądza o anonimizacji. Osobę można niekiedy wyodrębnić na podstawie kombinacji pozostałych cech, powiązać jej rekordy w jednym lub kilku zbiorach albo wywnioskować o niej określone informacje",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 48
+    },
+    {
+     "t": ". Również zastąpienie identyfikatora kodem co do zasady nie prowadzi do anonimizacji, jeżeli dane można nadal przypisać do osoby przy użyciu dodatkowych informacji. Jest to pseudonimizacja, a dane pseudonimizowane pozostają danymi osobowymi. O anonimizacji można mówić dopiero wtedy, gdy w konkretnym kontekście ryzyko identyfikacji z użyciem racjonalnie prawdopodobnych środków przestaje być realne.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "W opinii Grupy Roboczej Art. 29 (WP29) wskazano trzy ryzyka, które pomagają ocenić skuteczność anonimizacji: możliwość wyodrębnienia jednostki, łączenia rekordów odnoszących się do tej samej osoby oraz wywnioskowania informacji o osobie. Pseudonimizacja ogranicza bezpośrednią identyfikację, lecz nie usuwa danych z zakresu RODO, jeśli osoba może zostać zidentyfikowana przy użyciu dodatkowych informacji. W praktyce problemem jest zwłaszcza zbyt wąskie rozumienie identyfikowalności, nieuwzględnianie danych pomocniczych oraz szybki rozwój narzędzi analitycznych. Spór dotyczy także tego, czy test powinien opierać się na możliwościach konkretnego administratora, czy na szerszym, realistycznym kontekście dostępu do informacji",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 49
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Projekt wytycznych EROD 02/2026",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Dnia 7 lipca 2026 r. EROD przyjęła pierwszą wersję Wytycznych 02/2026 dotyczących anonimizacji i skierowała ją do konsultacji publicznych. Konsultacje zakończyły się 30 października 2026 r. Na dzień 6 grudnia 2026 r. EROD nadal udostępnia dokument jako wersję 1 przeznaczoną do konsultacji. Projekt ma zaktualizować podejście przedstawione w opinii WP29 z 2014 r., uwzględniając między innymi późniejsze orzecznictwo TSUE oraz rozwój technologii.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Projekt proponuje dwie metody oceny anonimowości. Podejście kontekstowe uwzględnia możliwości identyfikacji poszczególnych podmiotów, które mogą uzyskać dostęp do danych. Oznacza to, że ten sam zbiór może być anonimowy dla jednego podmiotu, a nadal pozwalać na identyfikację osoby przez inny podmiot dysponujący dodatkowymi informacjami. Podejście uproszczone pomija różnice w możliwościach tych podmiotów. Może być łatwiejsze do zastosowania i dawać większą pewność, że dane są anonimowe, ale może też prowadzić do uznania danych za osobowe, choć z perspektywy konkretnych podmiotów nie można już zidentyfikować osób, których dotyczą.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "W ramach obu podejść projekt proponuje trzy kryteria oceny: brak możliwości wyodrębnienia rekordu dotyczącego konkretnej osoby (",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "No Record Isolation",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "), brak możliwości powiązania danych z informacjami o tej samej osobie pochodzącymi z innych zbiorów (",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "No Linkage",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ") oraz brak możliwości wywnioskowania na podstawie danych konkretnych informacji o osobie (",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "No Inference",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "). Kryteria te służą ocenie skuteczności możliwych metod ponownej identyfikacji. Spełnienie wszystkich trzech pozwala uznać dane za anonimowe. Niespełnienie jednego z nich nie przesądza jednak automatycznie, że dane są osobowe – wymaga dalszej analizy, w tym oceny, czy możliwe jest faktyczne wyodrębnienie osoby",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 50
+    },
+    {
+     "t": ".",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Projekt nie ustanawia nowego wyjątku od prawa do usunięcia danych. Jego znaczenie polega na zaproponowaniu ram oceny, czy po zastosowaniu określonych środków dane nadal dotyczą osoby możliwej do zidentyfikowania. Dopiero wynik tej oceny pozwala ustalić, czy dane pozostają objęte zakresem RODO.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Usunięcie kryptograficzne w świetle kryteriów anonimizacji",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Projekt wytycznych EROD dotyczy oceny anonimizacji, ale nie rozstrzyga, czy zniszczenie klucza kryptograficznego prowadzi do anonimizacji ani czy samo w sobie wykonuje prawo z art. 17 RODO. Można jednak pomocniczo zastosować zaproponowane w nim kryteria do analizy identyfikowalności danych po zniszczeniu klucza: zbadać, czy nadal można wyodrębnić rekord dotyczący osoby, powiązać dane z informacjami z innych zbiorów lub wywnioskować informacje o tej osobie. Jest to propozycja analityczna, a nie stanowisko EROD. Niespełnienie jednego z kryteriów nie przesądza samo przez się o osobowym charakterze danych, lecz wymaga dalszej oceny możliwości identyfikacji w konkretnym kontekście.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Jeżeli zniszczenie klucza rzeczywiście uniemożliwia identyfikację osoby z użyciem środków, których użycia można racjonalnie oczekiwać, rezultat może prowadzić do nieodwracalnego pozbawienia danych charakteru osobowego. Samo zaszyfrowanie danych lub usunięcie jednego klucza nie powinno być jednak automatycznie traktowane jako anonimizacja ani jako wykonanie prawa do usunięcia",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "fn": 51
+    },
+    {
+     "t": ". Z technicznego punktu widzenia oznacza to, że ocena musi objąć nie tylko sam szyfrogram, lecz także metadane rekordu, jego rozmiar, powiązania z innymi rekordami i dzienniki operacji, które mogą pozwalać na wyodrębnienie rekordu lub powiązanie go z osobą mimo braku klucza.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "runs": [
+    {
+     "t": "Trwałość w czasie: kopie kluczy i kryptoanaliza kwantowa",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Motyw 26 RODO każe uwzględniać przy ocenie identyfikowalności także rozwój technologii. Dla usuwania kryptograficznego ma to bezpośrednie znaczenie, bo szyfrogram pozostaje na nośniku przez cały okres retencji kopii, a przyszły postęp kryptoanalizy może przywrócić możliwość jego odczytania. Szyfrowanie symetryczne (np. AES-256, ",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "Advanced Encryption Standard",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": " z kluczem 256-bitowym) pozostaje w praktyce odporne na znane ataki kwantowe. Problemem jest szyfrowanie klucza danych (ang. ",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": "data encryption key",
+     "i": true,
+     "b": false,
+     "c": "0000FF"
+    },
+    {
+     "t": ", DEK) algorytmem asymetrycznym, takim jak RSA (od nazwisk twórców: Rivest, Shamir, Adleman): jeżeli zaszyfrowany DEK i klucz publiczny zostają na nośniku, przyszły komputer kwantowy wykonujący algorytm Shora może odtworzyć zniszczony klucz prywatny, a przez niego dane. Trwałość usuwania kryptograficznego zależy więc od tego, jak chroniony jest klucz danych, a nie tylko od tego, czy zniszczono klucz prywatny. Prowadzi to do pytania, czy skuteczność usunięcia oceniać według obecnego stanu techniki, czy z uwzględnieniem zagrożeń, które mogą się zmaterializować w okresie przechowywania szyfrogramu. Brzmienie motywu 26 przemawia za drugim podejściem.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "runs": [
+    {
+     "t": "6. ",
+     "i": false,
+     "b": false
+    },
+    {
+     "t": "Porównanie metod według kryteriów prawnych i technicznych",
      "i": false,
      "b": false
     }
@@ -675,24 +1974,7 @@
    "type": "para",
    "runs": [
     {
-     "t": "Magda: to juz pewna forma podsumowania, moze dodamy do tabeli odpowiedzi. Musimy to przedyskutować",
-     "i": false,
-     "b": false,
-     "c": "0000FF"
-    },
-    {
-     "t": " ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Magda: usuwamy z artykułu ten punkt? Może być trudny dla osób nietechnicznych",
-     "i": false,
-     "b": false,
-     "c": "0000FF"
-    },
-    {
-     "t": " Każde kryterium ma odpowiednik prawny i techniczny:",
+     "t": "Każde kryterium ma odpowiednik prawny i techniczny:",
      "i": false,
      "b": false
     }
@@ -901,179 +2183,14 @@
    "source": null
   },
   {
-   "type": "heading",
-   "level": 1,
-   "runs": [
-    {
-     "t": "6. ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Pytania szczegółowe",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "runs": [
-    {
-     "t": "Prawo",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
    "type": "para",
    "runs": [
     {
-     "t": "Magda: czy rozważania w tym kierunku mają sens?",
+     "t": "Zestawienie ram prawnych z metodami technicznymi prowadzi do kilku ustaleń. M1 jest warunkiem koniecznym, ale bez procedury dla kopii prowadzi do powrotu danych po odtworzeniu. M2 daje pełny skutek, lecz jej koszt i ryzyko dla integralności kopii rosną wraz z liczbą kopii, a na nośnikach WORM w okresie blokady jest niewykonalna; koszt i trudność nie są jednak samodzielną przesłanką odmowy usunięcia. M3 może być przyjęta jedynie jako stan przejściowy: przy krótkiej, udokumentowanej retencji, ograniczonym dostępie do kopii i procedurze usuwania danych przed przywróceniem systemu do zwykłej eksploatacji. Skutek M4 zależy od architektury kluczy i od tego, czy po zniszczeniu klucza identyfikacja osoby przestaje być racjonalnie możliwa, także w perspektywie rozwoju kryptoanalizy. M5 daje najpełniejszą gwarancję usunięcia, ale narusza ciągłość łańcucha kopii i jest najdroższa.",
      "i": false,
      "b": false,
      "c": "0000FF"
     }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "decimal",
-   "items": [
-    [
-     {
-      "t": "Czy „usunięcie” wymaga zniszczenia zapisu, czy wystarczy trwała niemożność odzyskania informacji?",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Jak odróżnić obowiązek przechowywania wynikający z przepisów od retencji backupów przyjętej organizacyjnie?",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Czy wybór infrastruktury, z której nie da się usuwać (WORM), może usprawiedliwić odroczenie usunięcia, czy świadczy o braku ochrony danych w fazie projektowania?",
-      "i": false,
-      "b": false
-     }
-    ]
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "runs": [
-    {
-     "t": "IT",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Magda: wiemy, że praktycznie się nie da.",
-     "i": false,
-     "b": false,
-     "c": "0000FF"
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "decimal",
-   "items": [
-    [
-     {
-      "t": "Czy da się wiarygodnie odnaleźć wszystkie dane konkretnej osoby w kopiach zapasowych? ",
-      "i": false,
-      "b": false
-     },
-     {
-      "t": "Magda: wstępnie odpowiedziane przy metodach.",
-      "i": false,
-      "b": false,
-      "c": "0000FF"
-     }
-    ],
-    [
-     {
-      "t": "Jak zapobiec powrotowi usuniętych danych po odtworzeniu starszej kopii? ",
-      "i": false,
-      "b": false
-     },
-     {
-      "t": "Magda: wstępnie odpowiedziane przy metodach.",
-      "i": false,
-      "b": false,
-      "c": "0000FF"
-     }
-    ],
-    [
-     {
-      "t": "Jaką granularność kluczy przyjąć i jak objąć usuwaniem wszystkie kopie kluczy (KMS, HSM, repliki, procedury awaryjne)? ",
-      "i": false,
-      "b": false
-     },
-     {
-      "t": "Magda: nie wiem czy to ma sens tu opisywać. Chodzi o to, że jesli klucz będzie dla osoby, do kasując dane usunę wszystko co dotyczy osoby. Jesli klucz będzie na umowę, to usunę dane umów. Nie moge mieć kluczy łączonych. To problem logiczny.",
-      "i": false,
-      "b": false,
-      "c": "0000FF"
-     }
-    ],
-    [
-     {
-      "t": "Czy da się usunąć dane z wytrenowanego modelu? (to jest duży problem kosztów, bo wymaga przetrenowania modelu od nowa!) ",
-      "i": false,
-      "b": false
-     },
-     {
-      "t": "Magda: zrobię z tego podrozdział lub dodamy rodział dyskusja.",
-      "i": false,
-      "b": false,
-      "c": "0000FF"
-     }
-    ]
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "runs": [
-    {
-     "t": "Styk prawa i IT",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "decimal",
-   "items": [
-    [
-     {
-      "t": "Jakie dowody powinien przedstawić administrator, aby wykazać skuteczność wybranej metody?",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Czy skuteczność usunięcia oceniać według obecnego stanu techniki, czy z uwzględnieniem przyszłych zagrożeń (np. komputerów kwantowych)?",
-      "i": false,
-      "b": false
-     }
-    ]
    ]
   },
   {
@@ -1086,9 +2203,10 @@
      "b": false
     },
     {
-     "t": "Uwaga o kryptografii kwantowej",
+     "t": "Wnioski",
      "i": false,
-     "b": false
+     "b": false,
+     "c": "0000FF"
     }
    ]
   },
@@ -1096,7 +2214,40 @@
    "type": "para",
    "runs": [
     {
-     "t": "Magda: szyfrowanie RSA oparte jest na liczbach pierwszych, teoretycznie algorytm Shore dla komputerów kwantowych liczy liczby pierwsze z prędkością wykładniczą, a nie liniową.",
+     "t": "Prawo do usunięcia danych i obowiązki odporności cyfrowej nie są normami, z których jedna automatycznie uchyla drugą. Właściwa wykładnia wymaga rozdzielenia trzech pytań: czy art. 17 ust. 1 nakazuje usunięcie konkretnych danych; czy zachodzi jeden z wyjątków z art. 17 ust. 3; oraz jaki sposób techniczny pozwoli usunąć dane bez nieproporcjonalnego zagrożenia dla integralności i dostępności systemu. W szczególności art. 17 ust. 3 lit. b nie powinien być interpretowany jako generalna podstawa zachowania danych w kopiach zapasowych. Konieczne jest wykazanie konkretnego obowiązku prawnego i niezbędności dalszego przetwarzania.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Administrator powinien odrębnie określić i uzasadnić retencję kopii zapasowych, ograniczyć ich dostępność i rotację do poziomu niezbędnego dla odtwarzania oraz wdrożyć kontrolę, która zapobiega ponownemu wprowadzeniu danych po odtworzeniu. Gdy wybiera odroczenie usunięcia w kopii ze względu na jej integralność, powinien wykazać powód, ograniczyć użycie kopii wyłącznie do odtwarzania awaryjnego, określić krótki termin końcowy, rejestrować żądania i usunąć dane przed przywróceniem systemu do zwykłej eksploatacji. Takie podejście nie rozwiązuje wszystkich wątpliwości interpretacyjnych, lecz łączy wymóg skuteczności art. 17 z obowiązkiem zapewnienia odporności systemu.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Nośniki WORM i kopie niezmienialne nie zmieniają kwalifikacji danych ani zakresu stosowania RODO. Wpływają na wybór metody: selektywne usunięcie, skrócenie cyklu życia kopii, trwałe odseparowanie, zniszczenie nośnika albo usunięcie kryptograficzne. Anonimizacja jest skuteczna tylko wtedy, gdy identyfikacja przestaje być racjonalnie możliwa. Dopóki informacja pozostaje możliwa do odczytu, powiązania lub odtworzenia, administrator powinien traktować ją jako dane osobowe i wykazać podstawę dalszego przetwarzania.",
+     "i": false,
+     "b": false,
+     "c": "0000FF"
+    }
+   ]
+  },
+  {
+   "type": "para",
+   "runs": [
+    {
+     "t": "Wkładem opracowania jest:",
      "i": false,
      "b": false,
      "c": "0000FF"
@@ -1109,339 +2260,21 @@
    "items": [
     [
      {
-      "t": "Szyfrowanie symetryczne (np. AES-256) pozostaje w praktyce odporne na znane ataki kwantowe.",
+      "t": "porównanie metod usuwania na wspólnej, prawno-technicznej skali;",
       "i": false,
       "b": false
      }
     ],
     [
      {
-      "t": "Problemem jest szyfrowanie klucza danych (DEK) algorytmem RSA: jeżeli zaszyfrowany DEK i klucz publiczny zostają na nośniku, przyszły komputer kwantowy (algorytm Shora) może odtworzyć zniszczony klucz prywatny, a przez niego dane.",
+      "t": "włączenie czasu i rozwoju kryptoanalizy do oceny skuteczności usunięcia;",
       "i": false,
       "b": false
      }
     ],
     [
      {
-      "t": "Wniosek: trwałość usuwania kryptograficznego zależy od tego, jak chroniony jest klucz danych, a nie tylko od tego, czy zniszczono klucz prywatny.",
-      "i": false,
-      "b": false
-     }
-    ]
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 1,
-   "runs": [
-    {
-     "t": "8. ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Hipotezy",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "bullet",
-   "items": [
-    [
-     {
-      "t": "H1:",
-      "i": false,
-      "b": true
-     },
-     {
-      "t": " Żadna metoda nie jest najlepsza we wszystkich środowiskach; wybór zależy od rodzaju nośnika i od tego, czy część danych musi zostać.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "H2:",
-      "i": false,
-      "b": true
-     },
-     {
-      "t": " Usunięcie odroczone (M3) może być akceptowalne dla krótkoterminowych backupów, ale nie dla archiwów, w których dane pozostają czytelne latami.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "H3:",
-      "i": false,
-      "b": true
-     },
-     {
-      "t": " Usuwanie kryptograficzne (M4) jest najlepszym rozwiązaniem dla WORM i długiej retencji, ale tylko gdy architekturę kluczy zaplanowano z góry i zniszczono wszystkie kopie klucza.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "H4:",
-      "i": false,
-      "b": true
-     },
-     {
-      "t": " Skuteczność usuwania kryptograficznego trzeba oceniać w czasie, bo zależy od przyszłej odporności algorytmów chroniących klucze.",
-      "i": false,
-      "b": false
-     }
-    ]
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 1,
-   "runs": [
-    {
-     "t": "9. ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Studium przypadku",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Firma przechowuje dane klienta w systemie produkcyjnym, w codziennych backupach (retencja 90 dni) oraz w archiwum WORM (retencja kilkuletnia). Klient żąda usunięcia danych, ale część z nich (np. dokumentacja podatkowa) musi zostać.",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "para",
-   "runs": [
-    {
-     "t": "Do sytuacji stosuje się kolejno metody M1–M5 i ocenia je według kryteriów z tabeli. Dla metody M4 bada się warianty:",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "alpha",
-   "items": [
-    [
-     {
-      "t": "kopia klucza nadal istnieje w backupie KMS",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "wszystkie kopie klucza zniszczono;",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "klucz danych był chroniony RSA, a przyszły przeciwnik dysponuje komputerem kwantowym;",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "klucz danych chroniono symetrycznie lub algorytmem postkwantowym.",
-      "i": false,
-      "b": false
-     }
-    ]
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 1,
-   "runs": [
-    {
-     "t": "10. ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Konspekt artykułu",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "decimal",
-   "items": [
-    [
-     {
-      "t": "Wprowadzenie: prawo do zapomnienia w systemach, które mają pamiętać.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Ramy prawne: art. 17, wyjątki, retencja prawna a organizacyjna, art. 5, 25 i 32.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Ramy techniczne: backupy, WORM, szyfrowanie i hierarchia kluczy.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Metody usuwania M1–M5.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Porównanie metod według kryteriów prawnych i technicznych.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Trwałość usunięcia: kopie kluczy i zagrożenia kwantowe.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Studium przypadku.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Wnioski: test wyboru metody i rekomendacje projektowe.",
-      "i": false,
-      "b": false
-     }
-    ]
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 1,
-   "runs": [
-    {
-     "t": "11. ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Metody badawcze",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "bullet",
-   "items": [
-    [
-     {
-      "t": "Analiza przepisów RODO, orzecznictwa TSUE i wytycznych organów ochrony danych.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Analiza standardów technicznych (np. NIST SP 800-88 – sanitacja nośników, NIST SP 800-57 – zarządzanie kluczami).",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Modelowanie zagrożeń: kto, jakimi środkami i w jakim czasie mógłby odzyskać dane.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Porównanie metod na studium przypadku.",
-      "i": false,
-      "b": false
-     }
-    ]
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 1,
-   "runs": [
-    {
-     "t": "12. ",
-     "i": false,
-     "b": false
-    },
-    {
-     "t": "Oczekiwany wkład",
-     "i": false,
-     "b": false
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "format": "bullet",
-   "items": [
-    [
-     {
-      "t": "Porównanie metod usuwania na wspólnej, prawno-technicznej skali.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Prosty test wyboru metody w zależności od środowiska i obowiązków retencji.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Włączenie czasu i rozwoju kryptoanalizy do oceny skuteczności usunięcia.",
-      "i": false,
-      "b": false
-     }
-    ],
-    [
-     {
-      "t": "Rekomendacje projektowania backupów i systemów WORM tak, aby usuwanie było możliwe od początku.",
+      "t": "rekomendacje projektowania backupów i systemów WORM tak, aby usuwanie było możliwe od początku.",
       "i": false,
       "b": false
      }
@@ -1509,39 +2342,30 @@
    ]
   }
  ],
- "footnotes": [],
- "bibliography": [
+ "footnotes": [
   [
    {
-    "t": "[1] ",
-    "i": false
-   },
-   {
-    "t": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych)",
-    "i": true
-   },
-   {
-    "t": ". Dz.Urz. UE L 119 z 4.05.2016, s. 1–88.",
+    "t": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.Urz. UE L 119 z 4.05.2016, s. 1–88).",
     "i": false
    }
   ],
   [
    {
-    "t": "[2] E. Politou i in. „Backups and the right to be forgotten in the GDPR: An uneasy relationship”. W: ",
+    "t": "E. Politou i in., ",
     "i": false
    },
    {
-    "t": "Computer Law & Security Review",
+    "t": "Backups and the right to be forgotten in the GDPR: An uneasy relationship",
     "i": true
    },
    {
-    "t": " 34.6 (2018), s. 1247–1257. https://doi.org/10.1016/j.clsr.2018.08.006.",
+    "t": ", „Computer Law & Security Review” 2018, t. 34, nr 6, https://doi.org/10.1016/j.clsr.2018.08.006.",
     "i": false
    }
   ],
   [
    {
-    "t": "[3] European Data Protection Board. ",
+    "t": "Europejska Rada Ochrony Danych, ",
     "i": false
    },
    {
@@ -1549,13 +2373,25 @@
     "i": true
    },
    {
-    "t": ". Raport. Przyjęty 10 lutego 2026 r. Dostęp: 13 listopada 2026 r. European Data Protection Board, luty 2026. url: https://www.edpb.europa.eu/system/files/documents/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf.",
+    "t": ", Raport, Przyjęty 10 lutego 2026 r., opublikowany 18 lutego 2026 r. Dostęp: 13 listopada 2026 r., Europejska Rada Ochrony Danych, luty 2026, https://www.edpb.europa.eu/system/files/documents/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf.",
     "i": false
    }
   ],
   [
    {
-    "t": "[4] R. Chandramouli i E. A. Hibbard. ",
+    "t": "Tamże.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Tamże.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "R. Chandramouli, E. A. Hibbard, ",
     "i": false
    },
    {
@@ -1563,13 +2399,297 @@
     "i": true
    },
    {
-    "t": ". NIST Special Publication 800-88r2. Gaithersburg, MD: National Institute of Standards i Technology, 2025. https://doi.org/10.6028/NIST.SP.800-88r2.",
+    "t": ", NIST Special Publication 800-88r2, Gaithersburg, MD: National Institute of Standards i Technology, 2025, https://doi.org/10.6028/NIST.SP.800-88r2.",
     "i": false
    }
   ],
   [
    {
-    "t": "[5] Information Commissioner’s Office. ",
+    "t": "RODO.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2022/2555 z dnia 14 grudnia 2022 r. w sprawie środków na rzecz wysokiego wspólnego poziomu cyberbezpieczeństwa na terytorium Unii, zmieniająca rozporządzenie (UE) nr 910/2014 i dyrektywę (UE) 2018/1972 oraz uchylająca dyrektywę (UE) 2016/1148 (dyrektywa NIS 2) (Dz.Urz. UE L 333 z 27.12.2022, s. 80–152).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniające rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz.Urz. UE L 333 z 27.12.2022, s. 1–79).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Dyrektywa 95/46/WE Parlamentu Europejskiego i Rady z dnia 24 października 1995 r. w sprawie ochrony osób fizycznych w zakresie przetwarzania danych osobowych i swobodnego przepływu tych danych (Dz.Urz. WE L 281 z 23.11.1995, s. 31–50).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Tamże, art. 6 ust. 1 lit. e, art. 12 lit. b.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "E. Politou i in., ",
+    "i": false
+   },
+   {
+    "t": "Backups and the right to be forgotten",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Komisja Europejska, ",
+    "i": false
+   },
+   {
+    "t": "Wniosek dotyczący rozporządzenia Parlamentu Europejskiego i Rady w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i swobodnego przepływu takich danych (ogólne rozporządzenie o ochronie danych)",
+    "i": true
+   },
+   {
+    "t": ", COM(2012) 11 final, Bruksela, 25.01.2012, 2012, uzasadnienie, projekt art. 17, motywy 53–54.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "RODO, motywy 65–66, art. 17.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Tamże, art. 17 ust. 3 lit. b w zw. z art. 6 ust. 1 lit. c lub e.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "RODO, art. 32 ust. 1 lit. c; Urząd Ochrony Danych Osobowych, ",
+    "i": false
+   },
+   {
+    "t": "Usuwanie danych z kopii zapasowych systemów informatycznych",
+    "i": true
+   },
+   {
+    "t": ", „Biuletyn UODO” 2025, nr 11, s. 12–14.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 4.2.6, s. 20–21.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Urząd Ochrony Danych Osobowych, ",
+    "i": false
+   },
+   {
+    "t": "Usuwanie danych z kopii zapasowych",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., s. 2, 12–14.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "RODO, art. 5 ust. 1 lit. e, art. 13 ust. 2 lit. a, art. 14 ust. 2 lit. a, art. 30 ust. 1 lit. f; Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 4/2019 dotyczące artykułu 25 – Uwzględnianie ochrony danych w fazie projektowania oraz domyślna ochrona danych",
+    "i": true
+   },
+   {
+    "t": ", Wytyczne, Wersja 2.0, przyjęte 20 października 2020 r., Europejska Rada Ochrony Danych, 2020, pkt 82.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 4.2.5–4.2.6, s. 19–21; Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 4/2019",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 82; DORA, art. 12 ust. 1–2.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Wyrok Trybunału Sprawiedliwości z dnia 20 października 2022 r., Digi Távközlési és Szolgáltató Kft. przeciwko Nemzeti Adatvédelmi és Információszabadság Hatóság, C-77/21 (EU:C:2022:805), pkt 44–45, 60–62.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 4/2019",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 81–83.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 02/2025 dotyczące przetwarzania danych osobowych z wykorzystaniem technologii blockchain",
+    "i": true
+   },
+   {
+    "t": ", Wytyczne, Wersja 2.0, wersja ostateczna z 7 lipca 2026 r., Europejska Rada Ochrony Danych, 2026, pkt 7–9, 45–50.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Datatilsynet, ",
+    "i": false
+   },
+   {
+    "t": "Backup",
+    "i": true
+   },
+   {
+    "t": ", Katalog over foranstaltninger, aktualizacja 20 października 2025 r. Dostęp: 6 grudnia 2026 r., 2025, https://www.datatilsynet.dk/regler-og-vejledning/behandlingssikkerhed/katalog-over-foranstaltninger/backup; Datatilsynet, ",
+    "i": false
+   },
+   {
+    "t": "Sletning",
+    "i": true
+   },
+   {
+    "t": ", Część „Backup og sletning”. Dostęp: 6 grudnia 2026 r., https://www.datatilsynet.dk/regler-og-vejledning/behandlingssikkerhed/sletning.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 4.2.6, s. 20–21; załącznik, „Issue 1: Backups”.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 4/2019",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 82; E. Politou i in., ",
+    "i": false
+   },
+   {
+    "t": "Backups and the right to be forgotten",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., s. 1251–1252.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 4/2019",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 82; Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 02/2025",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 50–51; R. Chandramouli, E. A. Hibbard, ",
+    "i": false
+   },
+   {
+    "t": "Guidelines for Media Sanitization",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 3.2–3.2.5.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Information Commissioner’s Office, ",
     "i": false
    },
    {
@@ -1577,13 +2697,47 @@
     "i": true
    },
    {
-    "t": ". Dostęp: 13 listopada 2026 r. url: https://ico.org.uk/for-organisations/guide-to-dp/guide-to-the-uk-gdpr/individual-rights/right-to-erasure.",
+    "t": ", Wytyczne dotyczące UK GDPR. Dostęp: 6 grudnia 2026 r., https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/.",
     "i": false
    }
   ],
   [
    {
-    "t": "[6] J. Reardon, D. Basin i S. Capkun. „SoK: Secure Data Deletion”. W: ",
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Tamże.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "RODO.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "J. Reardon, D. Basin, S. Capkun, ",
+    "i": false
+   },
+   {
+    "t": "SoK: Secure Data Deletion",
+    "i": true
+   },
+   {
+    "t": " (w:) ",
     "i": false
    },
    {
@@ -1591,13 +2745,133 @@
     "i": true
    },
    {
-    "t": ". IEEE, 2013, s. 301–315. https://doi.org/10.1109/SP.2013.28.",
+    "t": ", IEEE, 2013, https://doi.org/10.1109/SP.2013.28.",
     "i": false
    }
   ],
   [
    {
-    "t": "[7] D. Boneh i R. J. Lipton. „A Revocable Backup System”. W: ",
+    "t": "Tamże.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Information Commissioner’s Office, ",
+    "i": false
+   },
+   {
+    "t": "Right to erasure",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "RODO.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Information Commissioner’s Office, ",
+    "i": false
+   },
+   {
+    "t": "Right to erasure",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., część „Do we have to erase personal data from backup systems?”",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "E. Politou i in., ",
+    "i": false
+   },
+   {
+    "t": "Backups and the right to be forgotten",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., s. 1251–1252; Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., pkt 4.2.6, s. 20–21; załącznik, s. 49.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "J. Reardon, D. Basin, S. Capkun, ",
+    "i": false
+   },
+   {
+    "t": "SoK: Secure Data Deletion",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.; E. Politou i in., ",
+    "i": false
+   },
+   {
+    "t": "Backups and the right to be forgotten",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "D. Boneh, R. J. Lipton, ",
+    "i": false
+   },
+   {
+    "t": "A Revocable Backup System",
+    "i": true
+   },
+   {
+    "t": " (w:) ",
     "i": false
    },
    {
@@ -1605,21 +2879,411 @@
     "i": true
    },
    {
-    "t": ". San Jose, CA: USENIX Association, 1996, s. 91–96. url: https://www.usenix.org/conference/6th-usenix-security-symposium/revocable-backup-system.",
+    "t": ", USENIX Association, San Jose, CA 1996, https://www.usenix.org/conference/6th-usenix-security-symposium/revocable-backup-system.",
     "i": false
    }
   ],
   [
    {
-    "t": "[8] E. Politou, E. Alepis i C. Patsakis. „Forgetting personal data and revoking consent under the GDPR: Challenges and proposed solutions”. W: ",
+    "t": "R. Chandramouli, E. A. Hibbard, ",
     "i": false
    },
    {
-    "t": "Journal of Cybersecurity",
+    "t": "Guidelines for Media Sanitization",
     "i": true
    },
    {
-    "t": " 4.1, tyy001 (2018). https://doi.org/10.1093/cybsec/tyy001.",
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "E. Politou, E. Alepis, C. Patsakis, ",
+    "i": false
+   },
+   {
+    "t": "Forgetting personal data and revoking consent under the GDPR: Challenges and proposed solutions",
+    "i": true
+   },
+   {
+    "t": ", „Journal of Cybersecurity” 2018, t. 4, nr 1, tyy001, https://doi.org/10.1093/cybsec/tyy001.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "R. Chandramouli, E. A. Hibbard, ",
+    "i": false
+   },
+   {
+    "t": "Guidelines for Media Sanitization",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "E. Politou i in., ",
+    "i": false
+   },
+   {
+    "t": "Backups and the right to be forgotten",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Wyrok Trybunału Sprawiedliwości z dnia 19 października 2016 r., Patrick Breyer przeciwko Bundesrepublik Deutschland, C-582/14 (EU:C:2016:779), pkt 43–49; RODO, art. 4 pkt 1, motyw 26.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Grupa Robocza Art. 29 ds. Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Opinia 05/2014 w sprawie technik anonimizacji",
+    "i": true
+   },
+   {
+    "t": ", WP216, Przyjęta 10 kwietnia 2014 r., Grupa Robocza Art. 29, 2014, s. 10–12.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Grupa Robocza Art. 29 ds. Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Opinia 05/2014",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., s. 10–12, 21–22; wyrok TSUE w sprawie C-582/14 (Breyer), pkt 43–49; E. M. Weitzenboeck i in., ",
+    "i": false
+   },
+   {
+    "t": "The GDPR and unstructured data: is anonymization possible?",
+    "i": true
+   },
+   {
+    "t": ", „International Data Privacy Law” 2022, t. 12, nr 3, https://doi.org/10.1093/idpl/ipac008.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Guidelines 02/2026 on Anonymisation",
+    "i": true
+   },
+   {
+    "t": ", Wytyczne, Wersja 1.0, przyjęta 7 lipca 2026 r. do konsultacji publicznych (8 lipca – 30 października 2026 r.). Dostęp: 6 grudnia 2026 r., Europejska Rada Ochrony Danych, 2026, https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en, pkt 3.2–3.5.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "E. Politou i in., ",
+    "i": false
+   },
+   {
+    "t": "Backups and the right to be forgotten",
+    "i": true
+   },
+   {
+    "t": ", dz. cyt., s. 1251–1252; RODO, art. 17.",
+    "i": false
+   }
+  ]
+ ],
+ "bibliography": [
+  [
+   {
+    "t": "Boneh D., Lipton R. J., ",
+    "i": false
+   },
+   {
+    "t": "A Revocable Backup System",
+    "i": true
+   },
+   {
+    "t": " (w:) ",
+    "i": false
+   },
+   {
+    "t": "Proceedings of the 6th USENIX Security Symposium",
+    "i": true
+   },
+   {
+    "t": ", USENIX Association, San Jose, CA 1996, https://www.usenix.org/conference/6th-usenix-security-symposium/revocable-backup-system.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Chandramouli R., Hibbard E. A., ",
+    "i": false
+   },
+   {
+    "t": "Guidelines for Media Sanitization",
+    "i": true
+   },
+   {
+    "t": ", NIST Special Publication 800-88r2, Gaithersburg, MD: National Institute of Standards i Technology, 2025, https://doi.org/10.6028/NIST.SP.800-88r2.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Datatilsynet, ",
+    "i": false
+   },
+   {
+    "t": "Backup",
+    "i": true
+   },
+   {
+    "t": ", Katalog over foranstaltninger, aktualizacja 20 października 2025 r. Dostęp: 6 grudnia 2026 r., 2025, https://www.datatilsynet.dk/regler-og-vejledning/behandlingssikkerhed/katalog-over-foranstaltninger/backup.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Datatilsynet, ",
+    "i": false
+   },
+   {
+    "t": "Sletning",
+    "i": true
+   },
+   {
+    "t": ", Część „Backup og sletning”. Dostęp: 6 grudnia 2026 r., https://www.datatilsynet.dk/regler-og-vejledning/behandlingssikkerhed/sletning.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Dyrektywa 95/46/WE Parlamentu Europejskiego i Rady z dnia 24 października 1995 r. w sprawie ochrony osób fizycznych w zakresie przetwarzania danych osobowych i swobodnego przepływu tych danych (Dz.Urz. WE L 281 z 23.11.1995, s. 31–50).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2022/2555 z dnia 14 grudnia 2022 r. w sprawie środków na rzecz wysokiego wspólnego poziomu cyberbezpieczeństwa na terytorium Unii, zmieniająca rozporządzenie (UE) nr 910/2014 i dyrektywę (UE) 2018/1972 oraz uchylająca dyrektywę (UE) 2016/1148 (dyrektywa NIS 2) (Dz.Urz. UE L 333 z 27.12.2022, s. 80–152).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "2025 Coordinated Enforcement Action: Implementation of the right to erasure by controllers",
+    "i": true
+   },
+   {
+    "t": ", Raport, Przyjęty 10 lutego 2026 r., opublikowany 18 lutego 2026 r. Dostęp: 13 listopada 2026 r., Europejska Rada Ochrony Danych, luty 2026, https://www.edpb.europa.eu/system/files/documents/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Guidelines 02/2026 on Anonymisation",
+    "i": true
+   },
+   {
+    "t": ", Wytyczne, Wersja 1.0, przyjęta 7 lipca 2026 r. do konsultacji publicznych (8 lipca – 30 października 2026 r.). Dostęp: 6 grudnia 2026 r., Europejska Rada Ochrony Danych, 2026, https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 02/2025 dotyczące przetwarzania danych osobowych z wykorzystaniem technologii blockchain",
+    "i": true
+   },
+   {
+    "t": ", Wytyczne, Wersja 2.0, wersja ostateczna z 7 lipca 2026 r., Europejska Rada Ochrony Danych, 2026.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Europejska Rada Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Wytyczne 4/2019 dotyczące artykułu 25 – Uwzględnianie ochrony danych w fazie projektowania oraz domyślna ochrona danych",
+    "i": true
+   },
+   {
+    "t": ", Wytyczne, Wersja 2.0, przyjęte 20 października 2020 r., Europejska Rada Ochrony Danych, 2020.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Grupa Robocza Art. 29 ds. Ochrony Danych, ",
+    "i": false
+   },
+   {
+    "t": "Opinia 05/2014 w sprawie technik anonimizacji",
+    "i": true
+   },
+   {
+    "t": ", WP216, Przyjęta 10 kwietnia 2014 r., Grupa Robocza Art. 29, 2014.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Information Commissioner’s Office, ",
+    "i": false
+   },
+   {
+    "t": "Right to erasure",
+    "i": true
+   },
+   {
+    "t": ", Wytyczne dotyczące UK GDPR. Dostęp: 6 grudnia 2026 r., https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Komisja Europejska, ",
+    "i": false
+   },
+   {
+    "t": "Wniosek dotyczący rozporządzenia Parlamentu Europejskiego i Rady w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i swobodnego przepływu takich danych (ogólne rozporządzenie o ochronie danych)",
+    "i": true
+   },
+   {
+    "t": ", COM(2012) 11 final, Bruksela, 25.01.2012, 2012.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Politou E., Alepis E., Patsakis C., ",
+    "i": false
+   },
+   {
+    "t": "Forgetting personal data and revoking consent under the GDPR: Challenges and proposed solutions",
+    "i": true
+   },
+   {
+    "t": ", „Journal of Cybersecurity” 2018, t. 4, nr 1, tyy001, https://doi.org/10.1093/cybsec/tyy001.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Politou E. i in., ",
+    "i": false
+   },
+   {
+    "t": "Backups and the right to be forgotten in the GDPR: An uneasy relationship",
+    "i": true
+   },
+   {
+    "t": ", „Computer Law & Security Review” 2018, t. 34, nr 6, https://doi.org/10.1016/j.clsr.2018.08.006.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Reardon J., Basin D., Capkun S., ",
+    "i": false
+   },
+   {
+    "t": "SoK: Secure Data Deletion",
+    "i": true
+   },
+   {
+    "t": " (w:) ",
+    "i": false
+   },
+   {
+    "t": "2013 IEEE Symposium on Security and Privacy",
+    "i": true
+   },
+   {
+    "t": ", IEEE, 2013, https://doi.org/10.1109/SP.2013.28.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.Urz. UE L 119 z 4.05.2016, s. 1–88).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniające rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz.Urz. UE L 333 z 27.12.2022, s. 1–79).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Urząd Ochrony Danych Osobowych, ",
+    "i": false
+   },
+   {
+    "t": "Usuwanie danych z kopii zapasowych systemów informatycznych",
+    "i": true
+   },
+   {
+    "t": ", „Biuletyn UODO” 2025, nr 11.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Weitzenboeck E. M. i in., ",
+    "i": false
+   },
+   {
+    "t": "The GDPR and unstructured data: is anonymization possible?",
+    "i": true
+   },
+   {
+    "t": ", „International Data Privacy Law” 2022, t. 12, nr 3, https://doi.org/10.1093/idpl/ipac008.",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Wyrok Trybunału Sprawiedliwości z dnia 19 października 2016 r., Patrick Breyer przeciwko Bundesrepublik Deutschland, C-582/14 (EU:C:2016:779).",
+    "i": false
+   }
+  ],
+  [
+   {
+    "t": "Wyrok Trybunału Sprawiedliwości z dnia 20 października 2022 r., Digi Távközlési és Szolgáltató Kft. przeciwko Nemzeti Adatvédelmi és Információszabadság Hatóság, C-77/21 (EU:C:2022:805).",
     "i": false
    }
   ]
